@@ -17,7 +17,7 @@ The F-Droid community welcomes your contribution. Without the community, there'l
 On the [Repomaker page](https://gitlab.com/fdroid/repomaker), click the fork button to create a fork of the project in your account.  
 Once you have forked the project, clone the repository to your development machine.
 
-To clone a repo
+To clone the repository with `ssh` , run the command below on your terminal 
 
 ```bash 
 $ git clone git@gitlab.com:@your_namespace/repomaker.git #ssh
