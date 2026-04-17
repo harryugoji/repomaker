@@ -1,6 +1,6 @@
 # Contributing guide 
 
-The repomaker community welcomes your contribution. Without the community, there'll be no repomaker. To make it easy for us to view and merge your pull requests, we suggest that you follow these guidelines to make the process as easy as possible.
+The F-Droid community welcomes your contribution. Without the community, there'll be no Repomaker. To make it easy for us to review and merge your pull requests, we suggest that you follow these guidelines to make the process as easy as possible.
 
 ## Table of content
 - [Guide](#guide)
