@@ -14,8 +14,8 @@ The F-Droid community welcomes your contribution. Without the community, there'l
 
 ### Forking the repo 
 
-On the repo page, click the fork button and create a fork of this repo in your account.  
-you have forked, clone the repository in your local machine
+On the [Repomaker page](https://gitlab.com/fdroid/repomaker), click the fork button to create a fork of the project in your account.  
+Once you have forked the project, clone the repository to your development machine.
 
 To clone a repo
 
