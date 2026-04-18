@@ -30,7 +30,7 @@ $ git clone https://gitlab.com/@your_namespace/repomaker.git
 
 ```
 
-Once cloned you should see the directory listed in your current directory
+After cloning the project successfully, you should see the project directory listed in your current directory
 
 ```bash
 
