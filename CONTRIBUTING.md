@@ -4,26 +4,38 @@ The F-Droid community welcomes your contribution. Without the community, there'l
 
 ## Table of content
 - [Guide](#guide)
+    - [Contribution checklist](#contribution-checklist) 
     - [Creating a fork](#forking-the-repo)
     - [Making your contribution](#making-your-contribution)
-    - [Contributing checklist](#contributing-checklist)
+    	- [Creating an issue](#to-create-an-issue)
+	    - [Creating a merge request](#creating-a-merge-request)
 
 - [FAQS](#faqs)
 
 ## Guide 
 
-### Forking the repo 
+### Contribution checklist
+
+- [ ] Fork the main repository.
+- [ ] Create a clone in my machine.
+- [ ] Create an issue in the issues tab
+- [ ] Create a branch to make my changes and named it well.
+- [ ] Commit my changes and gave it an awesome commit message.
+- [ ] Create a merge request and tag my issue in my merge request's description.
+
+
+### Forking the repository
 
 On the [Repomaker page](https://gitlab.com/fdroid/repomaker), click the fork button to create a fork of the project in your account.  
 Once you have forked the project, clone the repository to your development machine.
 
-To clone the repository with `ssh` , run the command below on your terminal 
+To clone the repository with `ssh` , run the command below in your terminal 
 
 ```bash 
-$ git clone git@gitlab.com:@your_namespace/repomaker.git
+$ git clone git@gitlab.com:@your_namespace/repomaker.git 
 ```
 
-To clone the repository with `https` , run the command below on your terminal
+To clone the repository with `https` , run the command below in your terminal
 
 ```bash
 $ git clone https://gitlab.com/@your_namespace/repomaker.git
@@ -41,7 +53,35 @@ repomaker #dir
 
 change your working directory into repomaker.
 
+
 ### Making your contribution
+
+Before creating a pull request, please head over to the [issues tab](https://gitlab.com/fdroid/repomaker/-/work_items) and create a new issue. Give the issue a good description that clearly explains your feature or fix.  
+
+If your are contributing or creating a merge request for an existing issue, please skip the above step but remember to mention the issue it addresses/closes in the merge request's description.  
+
+
+#### To create an issue
+
+In the top bar, select Search or go to and find your project.  
+
+1. Either:  
+
+ - In the left sidebar, select Plan > Work items, and then, in the upper-right corner, select New item.  
+ - In the upper-right corner, select the plus sign ( + ) and then, under In this project, select New work item.  
+From the Type dropdown list, select Issue if it is not already selected.  
+
+2. Complete the fields.  
+  
+3. Select Create issue.  
+
+The newly created issue opens.  
+
+
+Once you have created an issue, you can create a branch in your local machine's repository and make your contribution. 
+
+
+#### Creating a merge request
 
 To make a contribution, you should create a new branch and give it the name of your feature.  
 
@@ -50,43 +90,14 @@ $ git checkout -b my-awesome-contribution
 
 ```
 
+After making your contributions in your branch, Commit your changes, there's a good resource on how to write good commit messages [here](https://chris.beams.io/git-commit) and create a merge request.  
 
-After making your contributions in your branch, You should create a ticket in the [issues](https://gitlab.com/fdroid/repomaker/-/work_items) tab in the main [repo](https://gitlab.com/fdroid/repomaker).
-
-
-Commit your changes, there's a good resource on how to write good commit messages [here](https://chris.beams.io/git-commit) and create a merge request.
+**Please mention the issue which your merge request closes in the merge request's description**
 
 
-#### To create an issue
+You're done now.
 
-In the top bar, select Search or go to and find your project.  
-
-- Either:  
-
-1. In the left sidebar, select Plan > Work items, and then, in the upper-right corner, select New item.  
-2. In the upper-right corner, select the plus sign ( + ) and then, under In this project, select New work item.  
-From the Type dropdown list, select Issue if it is not already selected.  
-
-- Complete the fields.  
-  
-- Select Create issue.  
-
-The newly created issue opens.  
-
-
-Once you have created an issue, you can head over to the merge request tab and do a merge request  
-
-__You're done now__
-
-You can verify if you have taken all the steps by marking this checklist :).
-
-##### Contributing checklist 
-- [ ] Forked the main repo.
-- [ ] Created a clone in my machine.
-- [ ] Created a branch to make my changes and named it well.
-- [ ] Commit my changes and gave it an awesome commit message.
-- [ ] Created a ticket on the issues tab.
-- [ ] Create a merge request.
+You can verify if you have taken all the steps by marking this [checklist](#contribution-checklist) :).
 
 
 ## FAQS
