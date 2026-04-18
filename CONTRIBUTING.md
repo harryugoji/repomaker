@@ -20,8 +20,13 @@ Once you have forked the project, clone the repository to your development machi
 To clone the repository with `ssh` , run the command below on your terminal 
 
 ```bash 
-$ git clone git@gitlab.com:@your_namespace/repomaker.git #ssh
-$ git clone https://gitlab.com/@your_namespace/repomaker.git #https
+$ git clone git@gitlab.com:@your_namespace/repomaker.git
+```
+
+To clone the repository with `https` , run the command below on your terminal
+
+```bash
+$ git clone https://gitlab.com/@your_namespace/repomaker.git
 
 ```
 
