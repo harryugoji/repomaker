@@ -248,12 +248,6 @@ class AppTranslationCreateForm(AppForm):
             translation.activate(lang)
         return super(AppTranslationCreateForm, self).clean()
 
-    def clean(self):
-        lang = self.data.get('lang')
-        if lang and lang in modeltranslation_settings.AVAILABLE_LANGUAGES:
-            translation.activate(lang)
-        return super(AppTranslationCreateForm, self).clean()
-
     def clean_lang(self):
         lang = self.cleaned_data['lang'].lower()
         if not re.match(language_code_re, lang):
