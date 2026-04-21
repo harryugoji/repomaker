@@ -1,22 +1,9 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# UDP <udp@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-01 20:54+0000\n"
-"PO-Revision-Date: 2018-07-16 23:04+0000\n"
-"Last-Translator: ezjerry liao <ezjerry@gmail.com>\n"
-"Language-Team: Chinese (Traditional) <https://hosted.weblate.org/projects/f-droid/repomaker/zh_Hant/>\n"
-"Language: zh_Hant\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.1-dev\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:54+0000\nPO-Revision-Date: 2026-04-06 23:32+0000\nLast-Translator: UDP <udp@users.noreply.hosted.weblate.org>\nLanguage-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/projects/f-droid/repomaker/zh_Hant/>\nLanguage: zh_Hant\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 5.17-dev\n"
 
 #, python-format
 msgid "This file is not an update for %s"
@@ -26,7 +13,7 @@ msgid "This APK already exists in the current repo."
 msgstr "此 APK 已經存在於目前的軟體庫。"
 
 msgid "Invalid APK signature"
-msgstr "無效的 APK 簽名"
+msgstr "無效的 APK 簽署"
 
 msgid "Invalid APK."
 msgstr "無效的 APK。"
@@ -411,10 +398,10 @@ msgid "Name"
 msgstr "名稱"
 
 msgid "Storage"
-msgstr "存儲"
+msgstr "儲存"
 
 msgid "Add Storage"
-msgstr "增加存儲"
+msgstr "增加儲存"
 
 msgid "Fingerprint"
 msgstr "指紋"
@@ -423,13 +410,13 @@ msgid "Remove Repo"
 msgstr "移除軟體庫"
 
 msgid "Add storage to publish"
-msgstr "增加存儲以發佈"
+msgstr "增加儲存以發佈"
 
 msgid "Your repo will be automatically published when you add storage. Repomaker does not publically promote your stuff. Only people who receive the direct link to your repo will be able to see it."
-msgstr "當您增加存儲時，您的軟體庫將會自動發佈。軟體製作不會公開地推廣您的東西。只有接收到您的軟體庫直接鏈接的人才能看到它。"
+msgstr "當您增加儲存時，您的軟體庫將會自動發佈。軟體製作不會公開地推廣您的東西。只有接收到您的軟體庫直接連結的人才能看到它。"
 
 msgid "add storage"
-msgstr "增加存儲"
+msgstr "增加儲存"
 
 #, python-format
 msgid "You have  <span>%(app_count)s app</span> in your repo. Share it!"
@@ -504,26 +491,26 @@ msgid "There are no apps available in the selected category. Try clearing it."
 msgstr "所選取的類別中沒有可用的應用程式。嘗試清除它。"
 
 msgid "Delete Storage"
-msgstr "刪除存儲"
+msgstr "刪除儲存"
 
 #, python-format
 msgid "Are you sure you want to remove the storage at <strong>%(object)s</strong> from your repo?"
-msgstr "您確定要從您的軟體庫移除<strong>%(object)s</strong>存儲？"
+msgstr "您確定要從您的軟體庫移除<strong>%(object)s</strong>儲存？"
 
 msgid "This will not remove the content from that storage but will stop to publish future versions of your repo to it."
-msgstr "這不會從存儲中刪除內容，但將會停止向其發佈您的軟體庫未來版本。"
+msgstr "這不會從儲存中刪除內容，但將會停止向其發佈您的軟體庫未來版本。"
 
 msgid "Enable Storage"
-msgstr "啟用存儲"
+msgstr "啟用儲存"
 
 msgid "Disable Storage"
-msgstr "停用存儲"
+msgstr "停用儲存"
 
 msgid "Repo Address"
 msgstr "軟體庫位址"
 
 msgid "Edit Storage"
-msgstr "編輯存儲"
+msgstr "編輯儲存"
 
 msgid "Please make sure to add this public SSH key to your Git account for the upload to work. There are instructions for <a href=\"https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-keys.html#how-to-create-your-ssh-keys\">Gitlab</a> and <a href=\"https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys\">GitHub</a>."
 msgstr "為使上傳工作正常，請務必將此公共 SSH 金鑰增加到您的 Git 帳戶。在<a href=\"https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-keys.html#how-to-create-your-ssh-keys\"> Gitlab</a>和<a href=\"https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys\"> GitHub</a>有用法說明。"
@@ -547,7 +534,7 @@ msgid "Please make sure to add this public SSH key to your SSH server's <tt> <a 
 msgstr "請務必將此公共 SSH 金鑰增加到您的 SSH 伺服器 <tt> <a href=\"https://en.wikibooks.org/wiki/OpenSSH/Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/authorized_keys</a> </tt> 檔案，\t如果您尚未這樣做的話。"
 
 msgid "Security Warning: This gives repomaker write access to that storage. Please limit this user's access as much as possible."
-msgstr "安全警告：這使得 repomaker 對該存儲有覆寫存取權限。請盡可能限制該使用者的存取權限。"
+msgstr "安全警告：這使得 repomaker 對該儲存有覆寫存取權限。請盡可能限制該使用者的存取權限。"
 
 msgid "Username"
 msgstr "使用者名稱"
@@ -559,16 +546,16 @@ msgid "Path"
 msgstr "路徑"
 
 msgid "Your local default SSH key will be used to connect to the storage."
-msgstr "您本地預設的 SSH 金鑰將使用於連接到存儲。"
+msgstr "您本地預設的 SSH 金鑰將使用於連線到儲存。"
 
 msgid "Please make sure to authorize this public SSH key for your remote storage, if you have not done so already."
-msgstr "如果您還沒有授權，請務必為您遠端存儲授權公共 SSH 金鑰。"
+msgstr "如果您還沒有授權，請務必為您遠端儲存授權公共 SSH 金鑰。"
 
 msgid "Activate this storage only once you have added the SSH key."
-msgstr "要啟動此存儲只有在您之前已增加了 SSH 金鑰。"
+msgstr "要啟動此儲存只有在您之前已增加了 SSH 金鑰。"
 
 msgid "If this storage is experiencing problems, please check that the SSH key works properly."
-msgstr "如果這個存儲遇到問題，請檢查 SSH 金鑰能否正常工作。"
+msgstr "如果這個儲存遇到問題，請檢查 SSH 金鑰能否正常工作。"
 
 #, python-format
 msgid "Update %(storage_name)s"
@@ -576,7 +563,7 @@ msgstr "更新 %(storage_name)s"
 
 #, python-format
 msgid "Setup %(storage_name)s"
-msgstr "設置 %(storage_name)s"
+msgstr "設定 %(storage_name)s"
 
 msgid "cancel"
 msgstr "取消"
@@ -588,7 +575,7 @@ msgid "Here's how to copy the SSH Address from GitLab:"
 msgstr "這裡是如何從 GitLab 複製 SSH 位址："
 
 msgid "Setup a place to store your repo"
-msgstr "設置一個處所去存儲您的軟體庫"
+msgstr "設置一個地方儲存您的軟體庫"
 
 msgid "Git"
 msgstr "Git"
@@ -600,7 +587,7 @@ msgid "Git is a popular tool to version control things. You can securely publish
 msgstr "Git 是一款受好評的版本控制工具。您可以安全地將軟體庫發佈到 GitLab、GitHub 或任何其它的 Git 服務。Git 服務使用 SSH 安全的將檔案從您的電腦複製至遠端電腦。"
 
 msgid "Setup"
-msgstr "設置"
+msgstr "設定"
 
 msgid "GitLab"
 msgstr "GitLab"
@@ -615,7 +602,7 @@ msgid "Requires a personal web server or host that supports SSH"
 msgstr "需要個人 Web 伺服器或支援 SSH 的主機"
 
 msgid "SSH is a technology that can be used to copy files securely to remote computers. When using Git as storage, the files will also be copied via SSH. But the pure SSH option directly copies the files without using any other technology."
-msgstr "SSH 是一種可用於將檔案安全地複製到遠端電腦的技術。當使用 Git 作為存儲時，這些檔案也將透過 SSH 進行複制。但是 SSH 選項可以直接複製檔案，而無需使用任何其它技術。"
+msgstr "SSH 是一種可用於將檔案安全地複製到遠端電腦的技術。當使用 Git 作為儲存時，這些檔案也將透過 SSH 進行複制。但是 SSH 選項可以直接複製檔案，而無需使用任何其它技術。"
 
 msgid "Amazon S3"
 msgstr "Amazon S3"
@@ -624,7 +611,7 @@ msgid "Requires an Amazon account, Pricing varies"
 msgstr "需要 Amazon 帳號，價格各有不同"
 
 msgid "Amazon S3 is a web service offered by Amazon Web Services. Amazon S3 provides storages through web service interfaces. Pricing varies. Visit the Amazon S3 website for details."
-msgstr "Amazon S3 是 Amazon 網路服務所提供的 Web 服務。Amazon S3 透過 Web 服務介面提供存儲。有多種訂價，相關詳細資訊，請造訪 Amazon S3 網站。"
+msgstr "Amazon S3 是 Amazon 網路服務所提供的 Web 服務。Amazon S3 透過 Web 服務介面提供儲存。有多種訂價，相關詳細資訊，請造訪 Amazon S3 網站。"
 
 #, python-format
 msgid "Version %(version)s (%(date)s)"
@@ -713,7 +700,7 @@ msgid "This is the location where the uploaded files can be accessed from."
 msgstr "可以從這個位置存取已上傳的檔案。"
 
 msgid "Primary Storage"
-msgstr "主存儲"
+msgstr "主儲存"
 
 msgid "Make this storage the primary storage of the repository."
-msgstr "使此存儲作為軟體庫的主存儲。"
+msgstr "使此儲存作為軟體庫的主儲存。"
