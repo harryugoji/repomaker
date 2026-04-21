@@ -2,20 +2,9 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Roman Leo <roman.leo@gmx.de>, 2019.
+# VfBFan <drop0815@posteo.de>, 2026.
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-01 20:55+0000\n"
-"PO-Revision-Date: 2019-03-10 19:01+0000\n"
-"Last-Translator: Roman Leo <roman.leo@gmx.de>\n"
-"Language-Team: German <https://hosted.weblate.org/projects/f-droid/repomaker-javascript/de/>\n"
-"Language: de\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.5.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:55+0000\nPO-Revision-Date: 2026-02-04 11:30+0000\nLast-Translator: VfBFan <drop0815@posteo.de>\nLanguage-Team: German <https://hosted.weblate.org/projects/f-droid/repomaker-javascript/de/>\nLanguage: de\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.16-dev\n"
 
 #, javascript-format
 msgid "Available %s"
@@ -23,11 +12,11 @@ msgstr "Verfügbar %s"
 
 #, javascript-format
 msgid "This is the list of available %s. You may choose some by selecting them in the box below and then clicking the \"Choose\" arrow between the two boxes."
-msgstr "Dies ist die Liste der verfügbaren %s. Sie können einige auswählen, indem Sie sie in dem untenstehenden Feld auswählen und dann auf den Pfeil \"Auswählen\" zwischen den beiden Feldern klicken."
+msgstr "Dies ist die Liste der verfügbaren %s. Du kannst einige auswählen, indem du sie in dem untenstehenden Feld auswählst und dann auf den Pfeil „Auswählen“ zwischen den beiden Feldern klickst."
 
 #, javascript-format
 msgid "Type into this box to filter down the list of available %s."
-msgstr "Machen Sie in diesem Feld eine Eingabe, um die Liste der verfügbaren %s zu filtern."
+msgstr "In dieses Feld einen Begriff eingeben, um die Liste der verfügbaren %s zu filtern."
 
 msgid "Filter"
 msgstr "Filter"
@@ -37,7 +26,7 @@ msgstr "Alle auswählen"
 
 #, javascript-format
 msgid "Click to choose all %s at once."
-msgstr "Klicken Sie hier, um alle %s auf einmal auszuwählen."
+msgstr "Hier klicken, um alle %s auf einmal auszuwählen."
 
 msgid "Choose"
 msgstr "Auswählen"
@@ -51,14 +40,14 @@ msgstr "Ausgewählte %s"
 
 #, javascript-format
 msgid "This is the list of chosen %s. You may remove some by selecting them in the box below and then clicking the \"Remove\" arrow between the two boxes."
-msgstr "Dies ist die Liste der ausgewählten %s. Sie können einige davon entfernen, indem Sie sie in dem Feld unten auswählen und dann auf den Pfeil \"Entfernen\" zwischen den beiden Feldern klicken."
+msgstr "Dies ist die Liste der ausgewählten %s. Du kannst einige davon entfernen, indem du sie in dem Feld unten auswählst und dann auf den Pfeil \"Entfernen\" zwischen den beiden Feldern klickst."
 
 msgid "Remove all"
 msgstr "Alle entfernen"
 
 #, javascript-format
 msgid "Click to remove all chosen %s at once."
-msgstr "Klicken Sie, um alle ausgewählten %s auf einmal zu entfernen."
+msgstr "Hier klicken, um alle ausgewählten %s auf einmal zu entfernen."
 
 msgid "%(sel)s of %(cnt)s selected"
 msgid_plural "%(sel)s of %(cnt)s selected"
@@ -66,34 +55,34 @@ msgstr[0] "%(sel)s von %(cnt)s ausgewählt"
 msgstr[1] "%(sel)s von %(cnt)s ausgewählt"
 
 msgid "You have unsaved changes on individual editable fields. If you run an action, your unsaved changes will be lost."
-msgstr "Sie haben ungesicherte Änderungen an einzelnen editierbaren Feldern. Wenn Sie eine Aktion ausführen, gehen Ihre nicht gespeicherten Änderungen verloren."
+msgstr "Du hast ungesicherte Änderungen an einzelnen editierbaren Feldern. Wenn du eine Aktion ausführst, gehen deine nicht gespeicherten Änderungen verloren."
 
 msgid "You have selected an action, but you haven't saved your changes to individual fields yet. Please click OK to save. You'll need to re-run the action."
-msgstr "Sie haben eine Aktion ausgewählt, aber Ihre Änderungen an einzelnen Feldern noch nicht gespeichert. Bitte klicken Sie zum Speichern auf OK. Sie werden die Aktion wiederholen müssen."
+msgstr "Du hast eine Aktion ausgewählt, aber deine Änderungen an einzelnen Feldern noch nicht gespeichert. Bitte klicke zum Speichern auf OK. Du wirst die Aktion wiederholen müssen."
 
 msgid "You have selected an action, and you haven't made any changes on individual fields. You're probably looking for the Go button rather than the Save button."
-msgstr "Sie haben eine Aktion ausgewählt und keine Änderungen an einzelnen Feldern vorgenommen. Sie suchen wahrscheinlich eher nach der Schaltfläche \"Go\" als nach der Schaltfläche \"Save\"."
+msgstr "Du hast eine Aktion ausgewählt und keine Änderungen an einzelnen Feldern vorgenommen. Du suchst wahrscheinlich eher nach der Schaltfläche „Weiter“ anstatt nach „Speichern“."
 
 #, javascript-format
 msgid "Note: You are %s hour ahead of server time."
 msgid_plural "Note: You are %s hours ahead of server time."
-msgstr[0] "Hinweis: Sie sind %s Stunde vor der Serverzeit."
-msgstr[1] "Hinweis: Sie sind %s Stunden vor der Serverzeit."
+msgstr[0] "Hinweis: Du bist %s Stunde vor der Serverzeit."
+msgstr[1] "Hinweis: Du bist %s Stunden vor der Serverzeit."
 
 #, javascript-format
 msgid "Note: You are %s hour behind server time."
 msgid_plural "Note: You are %s hours behind server time."
-msgstr[0] "Hinweis: Sie liegen %s Stunde hinter der Serverzeit."
-msgstr[1] "Hinweis: Sie liegen %s Stunden hinter der Serverzeit."
+msgstr[0] "Hinweis: Du liegst %s Stunde hinter der Serverzeit."
+msgstr[1] "Hinweis: Du liegst %s Stunden hinter der Serverzeit."
 
 msgid "Now"
 msgstr "Jetzt"
 
 msgid "Choose a Time"
-msgstr "Wählen Sie eine Zeit"
+msgstr "Eine Zeit auswählen"
 
 msgid "Choose a time"
-msgstr "Wählen Sie eine Zeit"
+msgstr "Eine Zeit auswählen"
 
 msgid "Midnight"
 msgstr "Mitternacht"
@@ -114,7 +103,7 @@ msgid "Today"
 msgstr "Heute"
 
 msgid "Choose a Date"
-msgstr "Wählen Sie ein Datum"
+msgstr "Ein Datum auswählen"
 
 msgid "Yesterday"
 msgstr "Gestern"
@@ -187,7 +176,7 @@ msgid "S"
 msgstr "S"
 
 msgid "Show"
-msgstr "Zeigen"
+msgstr "Anzeigen"
 
 msgid "Hide"
 msgstr "Verstecken"
@@ -235,8 +224,8 @@ msgstr "Hier können nur Bilder hochgeladen werden."
 #, javascript-format
 msgid "Uploading %s file..."
 msgid_plural "Uploading %s files..."
-msgstr[0] "Lade %s Datei hoch..."
-msgstr[1] "Lade %s Dateien hoch..."
+msgstr[0] "%s Datei wird hochgeladen …"
+msgstr[1] "%s Dateien werden hochgeladen …"
 
 msgid "Try to drag and drop again!"
 msgstr "Ziehen und ablegen erneut versuchen!"

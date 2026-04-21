@@ -2,20 +2,11 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Roman Leo <roman.leo@gmx.de>, 2019.
+# full name <hosted-weblate.5w160@dralias.com>, 2025.
+# VfBFan <drop0815@posteo.de>, 2026.
+# VfBFan <vfbfan@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-01 20:54+0000\n"
-"PO-Revision-Date: 2019-03-10 19:01+0000\n"
-"Last-Translator: Roman Leo <roman.leo@gmx.de>\n"
-"Language-Team: German <https://hosted.weblate.org/projects/f-droid/repomaker/de/>\n"
-"Language: de\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.5.1\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:54+0000\nPO-Revision-Date: 2026-02-19 14:09+0000\nLast-Translator: VfBFan <vfbfan@users.noreply.hosted.weblate.org>\nLanguage-Team: German <https://hosted.weblate.org/projects/f-droid/repomaker/de/>\nLanguage: de\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.16.1-dev\n"
 
 #, python-format
 msgid "This file is not an update for %s"
@@ -223,7 +214,7 @@ msgid "Feature Graphic"
 msgstr "Funktionsgrafik"
 
 msgid "Drag and drop a feature graphic"
-msgstr "Feature-Bild ziehen und ablegen"
+msgstr "Funktionsgrafik ziehen und ablegen"
 
 msgid "Drag and drop .apk files"
 msgstr ".apk-Dateien ziehen und ablegen"
@@ -235,7 +226,7 @@ msgid "Editing Disabled"
 msgstr "Bearbeitung deaktiviert"
 
 msgid "This app gets updated automatically from the remote repo. If you want to edit it yourself, you need to disable automatic updates first. Please note that without automatic updates, you will need to add new versions manually."
-msgstr "Diese App wird automatisch vom Remote Repo aktualisiert. Wenn Sie es selbst bearbeiten möchten, müssen Sie zuerst die automatische Aktualisierung deaktivieren. Bitte beachten Sie, dass Sie ohne automatische Aktualisierungen neue Versionen manuell hinzufügen müssen."
+msgstr "Diese App wird automatisch vom Remote Repo aktualisiert. Wenn du sie selbst bearbeiten möchtest, musst du zuerst die automatische Aktualisierung deaktivieren. Bitte beachte, dass du ohne automatische Aktualisierungen neue Versionen manuell hinzufügen musst."
 
 msgid "Disable Automatic Updates"
 msgstr "Automatische Aktualisierungen deaktivieren"
@@ -245,7 +236,7 @@ msgstr "Funktionsgrafik löschen"
 
 #, python-format
 msgid "Are you sure you want to delete the feature graphic from your app <strong>%(app)s</strong>?"
-msgstr "Soll dieses Feature-Bild von deiner App <strong>%(app)s</strong> wirklich gelöscht werden?"
+msgstr "Soll diese Funktionsgrafik von deiner App <strong>%(app)s</strong> wirklich gelöscht werden?"
 
 #, python-format
 msgid "Languages (%(count)s)"
@@ -316,7 +307,7 @@ msgstr "Sprachcode"
 
 #, python-format
 msgid "Hello, %(user)s"
-msgstr "Hallo %(user)s!"
+msgstr "Hallo, %(user)s"
 
 msgid "Please Wait!"
 msgstr "Bitte warten!"
@@ -331,7 +322,7 @@ msgid "Try Again"
 msgstr "Bitte wiederholen"
 
 msgid "The button won't work for you. Please press F5 to try again."
-msgstr "Der Schaltfläche funktioniert bei Ihnen nicht. Bitte drücken Sie F5, um es erneut zu versuchen."
+msgstr "Der Schaltfläche funktioniert bei dir nicht. Bitte drücke F5, um es erneut zu versuchen."
 
 msgid "Error"
 msgstr "Fehler"
@@ -433,11 +424,11 @@ msgstr "Speicherort hinzufügen"
 #, python-format
 msgid "You have  <span>%(app_count)s app</span> in your repo. Share it!"
 msgid_plural "You have  <span>%(app_count)s apps</span> in your repo. Share it!"
-msgstr[0] "Sie haben <span>eine App</span> in Ihrer Repo. Teilen Sie sie!"
-msgstr[1] "Du haben <span>%(app_count)s Apps</span> in Ihrer Repo. Teilen Sie sie!"
+msgstr[0] "Du hast  <span>%(app_count)s App</span> in deinem Repo. Teile sie!"
+msgstr[1] "Du hast  <span>%(app_count)s Apps</span> in deinem Repo. Teile sie!"
 
 msgid "view repo"
-msgstr "Repo ansehen"
+msgstr "Repo anzeigen"
 
 msgid "share public link"
 msgstr "öffentlichen Link teilen"
@@ -624,7 +615,7 @@ msgid "Requires an Amazon account, Pricing varies"
 msgstr "Benötigt ein Amazon-Konto, die Preise dafür variieren"
 
 msgid "Amazon S3 is a web service offered by Amazon Web Services. Amazon S3 provides storages through web service interfaces. Pricing varies. Visit the Amazon S3 website for details."
-msgstr "Amazon S3 ist ein von Amazon Web Services angebotener Dienst. Amazon S3 bietet Speicherplatz über Webdienst-Schnittstellen. Die Kosten dafür sind unterschiedlich. Einzelheiten dazu findest du auf der Internetseite von Amazon S3."
+msgstr "Amazon S3 ist ein von Amazon Web Services angebotener Dienst. Amazon S3 bietet Speicherplatz über Webdienst-Schnittstellen. Die Kosten dafür sind unterschiedlich. Einzelheiten dazu findest du auf der Website von Amazon S3."
 
 #, python-format
 msgid "Version %(version)s (%(date)s)"
@@ -634,13 +625,13 @@ msgid "Added"
 msgstr "Hinzugefügt"
 
 msgid "There was an error creating the repository. Please try again!"
-msgstr "Es gab einen Fehler beim Anlegen des Projektarchivs. Bitte versuchen Sie es erneut!"
+msgstr "Es gab einen Fehler beim Anlegen des Projektarchivs. Bitte versuche es erneut!"
 
 msgid "Enter email"
 msgstr "E-Mail eingeben"
 
 msgid "Enter your email address and we'll send a link to reset it. If you did not sign up with an email, we cannot help you securely reset your password."
-msgstr "Geben Sie Ihre E-Mail-Adresse ein und wir senden Ihnen einen Link zum Zurücksetzen. Wenn Sie sich nicht mit einer E-Mail-Adresse angemeldet haben, können wir Ihnen nicht helfen, Ihr Passwort sicher zurückzusetzen."
+msgstr "Gib deine E-Mail-Adresse ein und wir senden dir einen Link zum Zurücksetzen deines Passworts. Wenn du dich nicht mit einer E-Mail-Adresse registriert hast, können wir dir beim sicheren Zurücksetzen deines Passworts nicht helfen."
 
 msgid "This is not a valid language code."
 msgstr "Dies ist kein gültiger Sprachcode."
