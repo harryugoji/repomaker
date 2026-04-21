@@ -2,8 +2,9 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # kak mi <wavelake@outlook.com>, 2020.
+# 大王叫我来巡山 <hamburger2048@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:54+0000\nPO-Revision-Date: 2020-08-06 21:32+0000\nLast-Translator: kak mi <wavelake@outlook.com>\nLanguage-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/f-droid/repomaker/zh_Hans/>\nLanguage: zh_Hans\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 4.2-dev\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:54+0000\nPO-Revision-Date: 2026-02-24 16:43+0000\nLast-Translator: 大王叫我来巡山 <hamburger2048@users.noreply.hosted.weblate.org>\nLanguage-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/f-droid/repomaker/zh_Hans/>\nLanguage: zh_Hans\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 5.16.1-dev\n"
 
 #, python-format
 msgid "This file is not an update for %s"
@@ -495,7 +496,7 @@ msgstr "删除存储"
 
 #, python-format
 msgid "Are you sure you want to remove the storage at <strong>%(object)s</strong> from your repo?"
-msgstr "是否从应用源删除<strong>%(object)s</strong>存储？"
+msgstr "是否从存储库删除 <strong>%(object)s</strong> 处的存储？"
 
 msgid "This will not remove the content from that storage but will stop to publish future versions of your repo to it."
 msgstr "该操作不会从存储中删除内容，并且将停止发布新版本应用源至该存储。"
