@@ -16,6 +16,13 @@ DATABASES = {
 SINGLE_USER_MODE = False
 
 ALLOWED_HOSTS = [os.getenv('REPOMAKER_HOSTNAME')]
+# Add CSRF_TRUSTED_ORIGINS as per
+# https://docs.djangoproject.com/en/4.2/ref/settings/#std:setting-CSRF_TRUSTED_ORIGINS
+CSRF_TRUSTED_ORIGINS = [
+    ('https://%s' % os.getenv('REPOMAKER_HOSTNAME')),
+    ('https://www.%s' % os.getenv('REPOMAKER_HOSTNAME')),
+]
+
 SECRET_KEY = os.getenv('REPOMAKER_SECRET_KEY')
 DEBUG = False
 

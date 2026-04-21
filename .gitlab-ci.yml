@@ -2,6 +2,7 @@ image: debian:bullseye
 
 stages:
   - test
+  - build
   - deploy
 
 variables:
@@ -27,8 +28,8 @@ variables:
 .setup-template: &setup-template
 - *apt-template
 - apt-get install
+      apksigner
       curl
-      fdroidserver
       git
       python3-babel
       python3-bleach
@@ -51,7 +52,11 @@ variables:
       python3-webview
       python3-wheel
       rsync
-
+      rclone
+      apksigner
+      default-jre-headless
+      openjdk-11-jdk
+      s3cmd
 
 pycodestyle:
   stage: test
@@ -66,6 +71,7 @@ pylint:
     - *setup-template
     - pip3 install -r requirements.txt
     - pip3 install -r requirements-dev.txt
+    - pip3 install -r requirements-gui.txt
 
   script:
     - ./tests/test-pylint.sh
@@ -96,15 +102,33 @@ docker:
   before_script:
     - echo $CI_JOB_TOKEN | docker login -u gitlab-ci-token --password-stdin registry.gitlab.com
   script:
-    - docker build -t $CI_REGISTRY_IMAGE:latest .
-    - docker tag $CI_REGISTRY_IMAGE:latest $CI_REGISTRY_IMAGE:bullseye
-    - docker tag $CI_REGISTRY_IMAGE:latest $CI_REGISTRY_IMAGE:django-2
-    - docker push $CI_REGISTRY_IMAGE:latest
-    - docker push $CI_REGISTRY_IMAGE:bullseye
-    - docker push $CI_REGISTRY_IMAGE:django-2
-
-  when: on_success
+    - docker build -t $CI_REGISTRY_IMAGE:$CI_COMMIT_BRANCH .
+    - docker push $CI_REGISTRY_IMAGE:$CI_COMMIT_BRANCH
   only:
-    - master
+    - protected-branch-for-testing
   environment:
       name: docker
+
+deploy:
+  stage: deploy
+  tags:
+    - deployment
+  before_script:
+    - apt-get -yq update
+    - apt-get -yqq install ssh
+    - install -m 600 -D /dev/null ~/.ssh/id_rsa
+    - echo "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/id_rsa
+    - ssh-keyscan -H $SSH_HOST > ~/.ssh/known_hosts
+  script:
+    - ssh $SSH_USER@$SSH_HOST "cd $WORK_DIR &&
+      [ -n "$(docker ps -q)" ] && docker stop $(docker ps -q) && docker system prune --force --volumes || true  &&
+      docker compose pull &&
+      docker compose up -d &&
+      exit"
+  after_script:
+    - rm -rf ~/.ssh
+  environment:
+    name: production
+    url: $SSH_HOST
+  only:
+    - protected-branch-for-testing

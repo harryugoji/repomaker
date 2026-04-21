@@ -127,10 +127,11 @@ class RemoteRepository(AbstractRepository):
                 continue
 
             # query for existing remote apps, if this repo was already saved
-            if self.pk:
-                query_set = RemoteApp.objects.filter(repo=self, package_id=app['packageName'])
+            query_set = RemoteApp.objects.filter(repo=self, package_id=app['packageName'])
 
             # update existing app or create a new one
+            #  disables 'query_set' before assignment (possibly-used-before-assignment)
+            # pylint: disable=E0606
             if self.pk and query_set.exists():
                 remote_app = query_set.get()
             else:

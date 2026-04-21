@@ -46,6 +46,17 @@
 			<button class="rm-repo-share-share-copy mdl-js-button" onclick="copyLink('{{ repo.get_fingerprint_url }}')">
 				{% trans 'copy link' %}
 			</button>
+			<form method="POST" action="{% url 'share-repo-to-appiverse' %}">
+				{% csrf_token %}
+				<input type="hidden" name="repo_url" value="{{ repo.get_fingerprint_url }}">
+				<input type="hidden" name="repo_name" value="{{ repo.name }}">
+				<input type="hidden" name="repo_description" value="{{ repo.description }}">
+				<input type="hidden" name="repo_fingerprint" value="{{ repo.fingerprint }}">
+				<button type="submit" title="Shares the link to the repo on appiverse.io for it to be used by the general public"
+                    class="rm-button-repo-share-appiverse">
+                    {% trans 'opt into dapper registry' %}
+                </button>
+		    </form>
 		</div>
 		<hr class="rm-repo-share-divider"/>
 

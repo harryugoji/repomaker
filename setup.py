@@ -76,7 +76,7 @@ setup(
     # requirements files see:
     # https://packaging.python.org/en/latest/requirements.html
     install_requires=[
-        'django >=2.0, <3.0',
+        'django==4.2.16',
         'django-allauth',
         'django-tinymce >=2.6.0, <3',
         'django-js-reverse>=0.9.0',
@@ -89,7 +89,7 @@ setup(
         'python-magic',
         'qrcode',
         'cryptography>=1.4.0',
-        'fdroidserver>=2.0',
+        'fdroidserver==2.3.2',
     ],
     # List additional groups of dependencies here (e.g. development dependencies).
     # You can install these using the following syntax, for example:

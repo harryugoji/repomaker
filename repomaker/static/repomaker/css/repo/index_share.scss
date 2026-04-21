@@ -50,6 +50,13 @@
     vertical-align: middle;
 }
 
+.rm-button-repo-share-appiverse {
+    @extend .rm-button, .mdl-button;
+    border-color: #0167cd;
+    margin-left: 50px;
+    color: #0167cd;
+}
+
 .rm-repo-share-add-scan {
     @extend .rm-no-underline;
     button {
@@ -85,3 +92,5 @@
         width: 30px;
     }
 }
+
+

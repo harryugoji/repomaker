@@ -1,0 +1,24 @@
+{% extends "repomaker/storage/detail.html" %}
+{% load i18n %}
+
+{% block help_text %}
+<p>
+	{% blocktrans trimmed %}
+	Please ensure that your storage provider is listed
+	<a href="https://rclone.org/#providers">here</a>
+    To access content, please ensure that your bucket/folder is public.
+	{% endblocktrans %}
+</p>
+{% endblock help_text %}
+
+{% block storage_details %}
+<li class="rm-storage-detail-info-item-container">
+	<span class="rm-storage-detail-info-item">
+		<i class="rm-storage-detail-info-item-icon">dns</i>
+		<span class="rm-storage-detail-info-item-title">{% trans 'Bucket' %}</span>
+		<span class="rm-storage-detail-info-item-subtitle">
+			{{ storage.bucket }}
+		</span>
+	</span>
+</li>
+{% endblock storage_details %}

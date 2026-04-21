@@ -1,5 +1,6 @@
 -r debian/requirements.txt
 apache-libcloud>=2.0.0
+<<<<<<< HEAD
 bleach>=2.1.4, <5.0
 cryptography>=1.4.0
 django >=2.0, <3.0
@@ -9,7 +10,25 @@ django-modeltranslation >=0.15
 django-js-reverse >=0.9.0
 django-sass-processor
 fdroidserver >=2.0
+=======
+androguard==3.3.5
+bleach>=2.1.4, <5.0
+cryptography>=1.4.0
+coverage==7.6.9
+django==4.2.16
+django-background-tasks==1.2.8
+django-allauth==0.44.0
+django-compressor==4.4
+django-modeltranslation >=0.15
+django-js-reverse >=0.9.0
+django-sass-processor
+fdroidserver==2.3.2
+>>>>>>> c0a3904 (Squash 190 commits into one)
 html5lib >= 1.1, <1.2
 libsass
 python-magic
 qrcode
+<<<<<<< HEAD
+=======
+androguard==3.3.5
+>>>>>>> c0a3904 (Squash 190 commits into one)

@@ -12,7 +12,7 @@ import logging
 import os
 
 from django.conf import global_settings
-from django.utils.translation import ugettext_lazy
+from django.utils.translation import gettext_lazy
 
 # Build paths inside the project like this: os.path.join(BASE_DIR, ...)
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -36,6 +36,10 @@ logging.getLogger().setLevel(logging.DEBUG)
 # Add your host here
 ALLOWED_HOSTS = ['127.0.0.1']
 
+# Add CSRF_TRUSTED_ORIGINS as per
+# https://docs.djangoproject.com/en/4.2/ref/settings/#std:setting-CSRF_TRUSTED_ORIGINS
+CSRF_TRUSTED_ORIGINS = ["http://localhost:8000"]
+
 # Location for media accessible via the web-server such as repo icons, screenshots, etc.
 MEDIA_ROOT = os.path.join(DATA_DIR, 'media')
 MEDIA_URL = "/media/"
@@ -44,7 +48,8 @@ MEDIA_URL = "/media/"
 PRIVATE_REPO_ROOT = os.path.join(DATA_DIR, 'private_repo')
 
 # Uncomment the next line to show this notice on every page
-# SITE_NOTICE = '''Maintenance ongoing. Please check back later.'''
+SITE_NOTICE = '''This is a Demo instance.
+All data and accounts will be deleted every Sunday at 00:00 UTC. '''
 
 # Database
 # https://docs.djangoproject.com/en/dev/ref/settings/#databases
@@ -195,7 +200,12 @@ MAX_ATTEMPTS = 23  # the number of attempts for marking a task as permanently fa
 # https://docs.djangoproject.com/en/dev/topics/i18n/
 
 LANGUAGE_CODE = 'en'
-LANGUAGES = [('en-us', ugettext_lazy('American English'))] + global_settings.LANGUAGES
+LANGUAGES = [('en-us', gettext_lazy('American English'))] + global_settings.LANGUAGES
+
+# defaults to the value of LANGUAGES
+# for the unit tests to pass, this list need to include at least:
+# en, en-us, de, and de-de
+MODELTRANSLATION_LANGUAGES = ('en-us', 'en', 'de-de', 'de', 'fr', 'zh-cn')
 
 # defaults to the value of LANGUAGES
 # for the unit tests to pass, this list need to include at least:
