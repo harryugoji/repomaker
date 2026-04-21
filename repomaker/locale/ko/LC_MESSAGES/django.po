@@ -2,20 +2,9 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Seokyong Jung <syjung6967@gmail.com>, 2020.
+# Myeongjin <aranet100@gmail.com>, 2026.
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-01 20:54+0000\n"
-"PO-Revision-Date: 2020-04-13 22:11+0000\n"
-"Last-Translator: Seokyong Jung <syjung6967@gmail.com>\n"
-"Language-Team: Korean <https://hosted.weblate.org/projects/f-droid/repomaker/ko/>\n"
-"Language: ko\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.0-dev\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:54+0000\nPO-Revision-Date: 2026-01-15 08:55+0000\nLast-Translator: Myeongjin <aranet100@gmail.com>\nLanguage-Team: Korean <https://hosted.weblate.org/projects/f-droid/repomaker/ko/>\nLanguage: ko\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Generator: Weblate 5.15.2\n"
 
 #, python-format
 msgid "This file is not an update for %s"
@@ -651,10 +640,10 @@ msgid "Enter SSH URL"
 msgstr "SSH URL 입력"
 
 msgid "Raw Git URL"
-msgstr "원본 Git URL"
+msgstr "원형 Git URL"
 
 msgid "This is the location where the uploaded files can be accessed from in raw form. Leave empty for GitHub or GitLab.com repositories."
-msgstr "이것은 업로드된 파일이 원시 형식으로 접근될 수 있는 위치입니다. GitHub 또는 GitLab.com 저장소들을 위해 비워 두세요."
+msgstr "이것은 업로드된 파일이 원형 형식으로 접근될 수 있는 위치입니다. GitHub 또는 GitLab.com 저장소들을 위해 비워 두세요."
 
 msgid "This URL must start with 'git@'."
 msgstr "이 URL은 'git@'으로 시작해야 합니다."
@@ -666,7 +655,7 @@ msgid "This URL is invalid. Please copy the exact SSH URL of your git repository
 msgstr "이 URL은 잘못되었습니다. 당신의 git 저장소의 정확한 SSH URL을 복사해주세요."
 
 msgid "Please add a valid URLfor the raw content of this git repository."
-msgstr "이 git 저장소의 원본 내용을 위한 올바른 URL을 추가해주세요."
+msgstr "이 git 저장소의 원형 내용을 위한 올바른 URL을 추가해주세요."
 
 msgid "Repository URL"
 msgstr "저장소 URL"
