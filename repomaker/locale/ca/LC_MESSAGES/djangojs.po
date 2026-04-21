@@ -2,20 +2,9 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # Jordina Nogués Graell <jordina.nogues@gmail.com>, 2020.
+# Ecron <ecron_89@hotmail.com>, 2025.
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-09-01 20:55+0000\n"
-"PO-Revision-Date: 2020-04-22 23:03+0000\n"
-"Last-Translator: Jordina Nogués Graell <jordina.nogues@gmail.com>\n"
-"Language-Team: Catalan <https://hosted.weblate.org/projects/f-droid/repomaker-javascript/ca/>\n"
-"Language: ca\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.0.2-dev\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:55+0000\nPO-Revision-Date: 2025-10-02 07:02+0000\nLast-Translator: Ecron <ecron_89@hotmail.com>\nLanguage-Team: Catalan <https://hosted.weblate.org/projects/f-droid/repomaker-javascript/ca/>\nLanguage: ca\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.14-dev\n"
 
 #, javascript-format
 msgid "Available %s"
@@ -37,42 +26,42 @@ msgstr "Tria'ls tots"
 
 #, javascript-format
 msgid "Click to choose all %s at once."
-msgstr ""
+msgstr "Feu clic per a triar tots els %s de colp."
 
 msgid "Choose"
-msgstr ""
+msgstr "Trieu"
 
 msgid "Remove"
-msgstr ""
+msgstr "Suprimeix"
 
 #, javascript-format
 msgid "Chosen %s"
-msgstr ""
+msgstr "S'han triat %s"
 
 #, javascript-format
 msgid "This is the list of chosen %s. You may remove some by selecting them in the box below and then clicking the \"Remove\" arrow between the two boxes."
-msgstr ""
+msgstr "Això és la llista dels %s triats. Podríeu suprimir-ne alguns seleccionant-los en la caixa de xota i fent clic en la fletxa «Suprimeix» que hi ha entre les dos caixes."
 
 msgid "Remove all"
 msgstr "Suprimeix-los tots"
 
 #, javascript-format
 msgid "Click to remove all chosen %s at once."
-msgstr ""
+msgstr "Feu clic per a suprimir tots els %s triats de colp."
 
 msgid "%(sel)s of %(cnt)s selected"
 msgid_plural "%(sel)s of %(cnt)s selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(sel)s de %(cnt)s seleccionat"
+msgstr[1] "%(sel)s de %(cnt)s seleccionats"
 
 msgid "You have unsaved changes on individual editable fields. If you run an action, your unsaved changes will be lost."
 msgstr "Tens canvis sense guardar en camps editables individuals. Si executes una acció, es perdran els teus canvis sense guardar."
 
 msgid "You have selected an action, but you haven't saved your changes to individual fields yet. Please click OK to save. You'll need to re-run the action."
-msgstr ""
+msgstr "Heu seleccionat una acció, però encara no heu desat els canvis dels camps individuals. Feu clic en D'acord per a desar-los. Haureu de tornar a executar l'acció."
 
 msgid "You have selected an action, and you haven't made any changes on individual fields. You're probably looking for the Go button rather than the Save button."
-msgstr ""
+msgstr "Heu seleccionat una acció, però no heu fet cap canvi als camps individuals. Probablement esteu cercant el botó Ves en comptes del botó Desa."
 
 #, javascript-format
 msgid "Note: You are %s hour ahead of server time."
@@ -83,29 +72,29 @@ msgstr[1] "Nota: Vas %s hores per devant de l'hora del servidor."
 #, javascript-format
 msgid "Note: You are %s hour behind server time."
 msgid_plural "Note: You are %s hours behind server time."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nota: Aneu %s hora darrere de l'hora del servidor."
+msgstr[1] "Nota: Aneu %s hores darrere de l'hora del servidor."
 
 msgid "Now"
 msgstr "Ara"
 
 msgid "Choose a Time"
-msgstr ""
+msgstr "Trieu una hora"
 
 msgid "Choose a time"
-msgstr ""
+msgstr "Trieu una hora"
 
 msgid "Midnight"
 msgstr "Mitjanit"
 
 msgid "6 a.m."
-msgstr ""
+msgstr "6 a. m."
 
 msgid "Noon"
 msgstr "Migdia"
 
 msgid "6 p.m."
-msgstr ""
+msgstr "6 p. m."
 
 msgid "Cancel"
 msgstr "Cancel·lar"
@@ -114,7 +103,7 @@ msgid "Today"
 msgstr "Avui"
 
 msgid "Choose a Date"
-msgstr ""
+msgstr "Trieu una data"
 
 msgid "Yesterday"
 msgstr "Ahir"
