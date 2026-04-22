@@ -55,7 +55,7 @@ class RepositoryTestCase(RmTestCase):
         self.assertTrue(os.path.getsize(qr_abs_path) > 250)
 
         # assert that the repo homepage has been created
-        _generate_page.called_once_with()
+        _generate_page.assert_called_once_with()
 
         # assert that the keys and fingerprint have been created properly
         self.assertTrue(len(repo.public_key) >= 2500)
@@ -281,7 +281,7 @@ class RepositoryTestCase(RmTestCase):
             self.assertEqual(METADATA_VERSION, entry['version'])
 
         # assert that repository homepage was re-created
-        _generate_page.called_once_with()
+        _generate_page.assert_called_once_with()
 
     @patch('repomaker.models.storage.GitStorage.publish')
     @patch('repomaker.models.storage.SshStorage.publish')
@@ -379,7 +379,7 @@ class RepositoryTestCase(RmTestCase):
         repo.update()
 
         # assert that repository homepage has been created
-        _generate_page.called_once_with()
+        _generate_page.assert_called_once_with()
 
         # prepare the index to be added as a new remote repository
         index_path = os.path.join(repo.get_repo_path(), 'index-v1.jar')

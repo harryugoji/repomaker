@@ -120,7 +120,7 @@ class RemoteAppTestCase(RmTestCase):
         self.assertEqual('new_etag', self.app.icon_etag)
 
         # assert that local app icons have been updated
-        update_icon.called_once_with(self.app.icon)
+        update_icon.assert_called_once_with(self.app.icon)
 
     def test_update_translations_new(self):
         # update remote app translation with a new one
