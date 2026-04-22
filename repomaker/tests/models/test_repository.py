@@ -128,7 +128,7 @@ class RepositoryTestCase(RmTestCase):
         self.assertTrue(repo.qrcode)
 
         # assert that repository homepage was re-created
-        _generate_page.called_once_with()
+        _generate_page.assert_called_once_with()
 
     def test_set_url_to_none(self):
         repo = self.repo
