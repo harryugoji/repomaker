@@ -28,14 +28,14 @@ variables:
 .setup-template: &setup-template
 - *apt-template
 - apt-get install
-      build-essential
-      python3-dev
       apksigner
+      build-essential
       curl
       git
       python3-babel
       python3-bleach
       python3-cryptography
+      python3-dev
       python3-django-allauth
       python3-django-compressor
       python3-django-modeltranslation
@@ -49,13 +49,13 @@ variables:
       python3-qrcode
       python3-rcssmin
       python3-rjsmin
+      python3-venv
       python3-setuptools
       python3-websocket
       python3-webview
       python3-wheel
       rsync
       rclone
-      apksigner
       default-jre-headless
       default-jdk
       s3cmd
@@ -71,6 +71,8 @@ pylint:
   stage: test
   before_script:
     - *setup-template
+    - python3 -m venv .venv
+    - source .venv/bin/activate
     - pip3 install -r requirements.txt
     - pip3 install -r requirements-dev.txt
     - pip3 install -r requirements-gui.txt
@@ -88,7 +90,6 @@ units:
   before_script:
     - *setup-template
     - apt-get install npm
-    - apt install python3-venv
     - python3 -m venv .venv
     - source .venv/bin/activate
     - ./setup.sh
