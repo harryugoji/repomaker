@@ -1,4 +1,4 @@
-image: debian:bullseye
+image: debian:trixie
 
 stages:
   - test
@@ -28,6 +28,8 @@ variables:
 .setup-template: &setup-template
 - *apt-template
 - apt-get install
+      build-essential
+      python3-dev
       apksigner
       curl
       git
@@ -55,7 +57,7 @@ variables:
       rclone
       apksigner
       default-jre-headless
-      openjdk-11-jdk
+      default-jdk
       s3cmd
 
 pycodestyle:
@@ -86,6 +88,9 @@ units:
   before_script:
     - *setup-template
     - apt-get install npm
+    - apt install python3-venv
+    - python3 -m venv .venv
+    - source .venv/bin/activate
     - ./setup.sh
     - pip3 install -r requirements-dev.txt
     - npm install --user
