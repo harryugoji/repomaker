@@ -38,7 +38,7 @@ class RemoteApp(AbstractApp):
         :return: True if app changed, False otherwise
         """
         if 'lastUpdated' not in app:
-            logging.warning("App %s is missing 'lastUpdated' in index")
+            logging.warning("App %s is missing 'lastUpdated' in index", app)
             return False
 
         # don't update if app hasn't changed since last update
@@ -50,7 +50,7 @@ class RemoteApp(AbstractApp):
             self.last_updated_date = last_update
 
         if 'name' not in app:
-            logging.warning("App %s is missing 'name' in index")
+            logging.warning("App %s is missing 'name' in index", app)
             return False
         self.name = app['name']
         if 'summary' in app and not self._move_to_localized(app, 'summary'):

@@ -1,4 +1,9 @@
-from pkg_resources import Requirement, resource_filename
+from importlib.resources import files
+from importlib.metadata import version, PackageNotFoundError
+try:
+    current_version = version("repomaker")
+except PackageNotFoundError:
+    print("Package not installed")
 from repomaker.settings import *  # pylint: disable=wildcard-import,unused-wildcard-import
 
 
@@ -19,7 +24,7 @@ MEDIA_ROOT = os.path.join(DATA_DIR, 'media')
 PRIVATE_REPO_ROOT = os.path.join(DATA_DIR, 'private_repo')
 
 # Static repomaker files (CSS, JavaScript, Images)
-STATIC_ROOT = resource_filename(Requirement.parse("repomaker"), "repomaker-static")
+STATIC_ROOT = str(files('repomaker').joinpath('repomaker-static'))
 NODE_MODULES_ROOT = os.path.join(STATIC_ROOT, 'node_modules')
 
 STATICFILES_DIRS = [
