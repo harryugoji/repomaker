@@ -10,12 +10,17 @@ https://docs.djangoproject.com/en/dev/ref/settings/
 
 import logging
 import os
+import tempfile
 
 from django.conf import global_settings
 from django.utils.translation import gettext_lazy
 
 # Build paths inside the project like this: os.path.join(BASE_DIR, ...)
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+TEST_FILES_DIR = os.path.join(BASE_DIR, 'tests')
+
+TEST_DIR = os.path.join(tempfile.gettempdir(), 'test_dir')
 
 # Where user data such as repositories will be stored
 DATA_DIR = os.path.join(BASE_DIR, 'data')
