@@ -32,6 +32,7 @@ variables:
       build-essential
       curl
       git
+      libmagic1
       python3-babel
       python3-bleach
       python3-cryptography
