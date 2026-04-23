@@ -27,20 +27,20 @@ class ApkUploadView(ApkUploadMixin, UpdateView):
         return HttpResponseNotFound()
 
     def post(self, request, *args, **kwargs):
-        form_class = self.get_form_class()
-        form = self.get_form(form_class)
+        form = self.get_form()
         if form.is_valid():
             return self.form_valid(form)
-        else:
-            return self.form_invalid(form)
+        return self.form_invalid(form)
 
+    def form_valid(self, form):
         # add posted APKs
         added_apks = self.add_apks()
+
         if len(added_apks['failed']) > 0:
             form.add_error('apks', self.get_error_msg(added_apks['failed']))
-            return super(ApkUploadView, self).form_invalid(form)
+            return self.form_invalid(form)
 
-        # don't let the View create anything as we already did
+        # don't let UpdateView save anything automatically
         return HttpResponseRedirect(self.get_success_url())
 
     def get_success_url(self):
