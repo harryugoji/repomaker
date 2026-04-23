@@ -76,4 +76,5 @@ class MiscTest(RmTestCase):
 
         # Check that the rendered context contains a None site_notice
         self.assertTrue('site_notice' in response.context)
-        self.assertIsNone(response.context['site_notice'])
+        self.assertIsNotNone(response.context['site_notice'])
+        self.assertEqual(settings.SITE_NOTICE, response.context['site_notice'])
