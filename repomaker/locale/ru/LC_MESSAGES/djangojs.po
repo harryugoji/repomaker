@@ -8,10 +8,6 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-<<<<<<< HEAD
-"POT-Creation-Date: 2018-09-01 20:55+0000\n"
-=======
->>>>>>> c0a3904 (Squash 190 commits into one)
 "PO-Revision-Date: 2020-04-09 03:09+0000\n"
 "Last-Translator: Golubev Alexander <fatzer2@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/f-droid/repomaker-javascript/ru/>\n"
