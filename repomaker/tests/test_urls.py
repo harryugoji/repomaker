@@ -75,8 +75,9 @@ class UrlsTest(RmTestCase):
                 expectation = 200  # showing an index is always possible
             elif 'add_repo' == url.name or 'add_remote_repo' == url.name:
                 expectation = 200  # adding a new (remote) repo is always possible
+            # Sharing a repo to appiverse is possible once a repo is published
             elif 'share-repo-to-appiverse' == url.name:
-                expectation = 200 # Sharing a repo to appiverse is possible once a repo is published
+                expectation = 200
             elif 'app' == url.name or 'app_edit' == url.name:
                 # expectation = 404  # apps are bound to repo and return 404 when not found there
                 # XXX unless I'm reading this wrong, it's requesting an app that is in the repo,
@@ -88,5 +89,6 @@ class UrlsTest(RmTestCase):
                                                              'status_code': expectation})
 
             response = self.client.get(resolved_url)
-            print(url.name, response.status_code) # important to show urls and their status
+            # important to show urls and their status
+            print(url.name, response.status_code)
             self.assertEqual(expectation, response.status_code)
