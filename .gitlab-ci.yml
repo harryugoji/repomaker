@@ -139,3 +139,5 @@ deploy:
     url: $SSH_HOST
   only:
     - master
+  needs:
+    - docker
