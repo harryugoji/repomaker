@@ -112,7 +112,7 @@ docker:
     - docker build -t $CI_REGISTRY_IMAGE:$CI_COMMIT_BRANCH .
     - docker push $CI_REGISTRY_IMAGE:$CI_COMMIT_BRANCH
   only:
-    - protected-branch-for-testing
+    - master
   environment:
       name: docker
 
@@ -138,4 +138,4 @@ deploy:
     name: production
     url: $SSH_HOST
   only:
-    - protected-branch-for-testing
+    - master
