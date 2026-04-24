@@ -101,7 +101,7 @@ units:
     - ./tests/test-units.sh
 
 docker:
-  stage: deploy
+  stage: build
   image: docker:git
   services:
     - docker:dind
