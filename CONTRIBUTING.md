@@ -100,7 +100,7 @@ You're done now.
 You can verify if you have taken all the steps by marking this [checklist](#contribution-checklist) :).
 
 
-## FAQS
+
 
 
  
