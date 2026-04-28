@@ -20,7 +20,7 @@ The F-Droid community welcomes your contribution. Without the community, there'l
 - [ ] Create a clone in my machine.
 - [ ] Create an issue in the issues tab
 - [ ] Create a branch to make my changes and named it well.
-- [ ] Commit my changes and gave it an awesome commit message.
+- [ ] Commit my changes and give it an awesome commit message.
 - [ ] Create a merge request and tag my issue in my merge request's description.
 
 
