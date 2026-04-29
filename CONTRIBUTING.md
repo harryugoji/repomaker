@@ -7,8 +7,10 @@ The F-Droid community welcomes your contribution. Without the community, there'l
     - [Contribution checklist](#contribution-checklist) 
     - [Creating a fork](#forking-the-repo)
     - [Making your contribution](#making-your-contribution)
-    	- [Creating an issue](#to-create-an-issue)
-	    - [Creating a merge request](#creating-a-merge-request)
+    - [Creating an issue](#to-create-an-issue)
+    - [Creating a merge request](#creating-a-merge-request)
+    - [Contact us](#contact-us)
+    - [Weekly office hours](#weekly-office-hours)
 
 - [FAQS](#faqs)
 
@@ -100,7 +102,28 @@ You're done now.
 You can verify if you have taken all the steps by marking this [checklist](#contribution-checklist) :).
 
 
+### Contact us
 
+To reach out or communicate with us, feel free to use any of the following channels 
+	- [Matrix channel](https://app.element.io/#/room/#fdroid-dev:f-droid.org)
+	- [OFTC IRC](#fdroid-dev)
 
+### Weekly office hours
 
- 
+We also scheduled meeting time to discuss important topics for F-Droid.  Also, anyone can come ask the core contributors questions.  The meeting is every Thursday, and changes every other week so we can cover more time zones. On 
+
+	- *Odd* weeks we meet at *11:30 UTC*
+	- *Even* weeks we meet at *18:00 UTC*
+
+We use Jitsi voice/video, you can find a link to the meeting room [here](https://meet.greenhost.net/fdroid).
+
+To find out how your time compares from UTC from [click here](https://time.is/UTC#time_difference).  
+You can also check the week number from [here](https://week-number.org/), alternatively, you can run the following command to see the week number
+
+```bash
+$ date +%V
+
+```
+
+You can also find the agenda [here](https://pads.c3w.at/drive/#/2/drive/edit/-OZvi14qLQNyjcVle20631nj/).  
+You can also get weekly reminders by following the steps [here](https://gitlab.com/fdroid/meeting-alert).  
