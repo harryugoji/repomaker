@@ -107,7 +107,7 @@ You can verify if you have taken all the steps by marking this [checklist](#cont
 To reach out or communicate with us, feel free to use any of the following channels 
 
 - [Matrix channel](https://app.element.io/#/room/#fdroid-dev:f-droid.org)
-- [OFTC IRC](#fdroid-dev)
+- [OFTC IRC](https://webchat.oftc.net/?randomnick=1&channels=fdroid-dev&prompt=1)
 
 ### Weekly office hours
 
