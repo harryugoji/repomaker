@@ -127,10 +127,13 @@ deploy:
     - echo "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/id_rsa
     - ssh-keyscan -H $SSH_HOST > ~/.ssh/known_hosts
   script:
-    - ssh $SSH_USER@$SSH_HOST "cd $WORK_DIR &&
-      [ -n "$(docker ps -q)" ] && docker stop $(docker ps -q) && docker system prune --force --volumes || true  &&
-      docker compose pull &&
-      docker compose up -d &&
+    - ssh $SSH_USER@$SSH_HOST "cd $WORK_DIR && \
+      docker compose down --remove-orphans --volumes && \
+      docker image prune -af && \
+      docker system prune -af --volumes && \
+      sudo rm -rvf /var/lib/repomaker/ && \
+      docker compose pull && \
+      docker compose up -d && \
       exit"
   after_script:
     - rm -rf ~/.ssh
