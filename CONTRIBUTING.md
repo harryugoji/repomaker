@@ -105,15 +105,16 @@ You can verify if you have taken all the steps by marking this [checklist](#cont
 ### Contact us
 
 To reach out or communicate with us, feel free to use any of the following channels 
-	- [Matrix channel](https://app.element.io/#/room/#fdroid-dev:f-droid.org)
-	- [OFTC IRC](#fdroid-dev)
+
+- [Matrix channel](https://app.element.io/#/room/#fdroid-dev:f-droid.org)
+- [OFTC IRC](#fdroid-dev)
 
 ### Weekly office hours
 
 We also scheduled meeting time to discuss important topics for F-Droid.  Also, anyone can come ask the core contributors questions.  The meeting is every Thursday, and changes every other week so we can cover more time zones. On 
 
-	- *Odd* weeks we meet at *11:30 UTC*
-	- *Even* weeks we meet at *18:00 UTC*
+- *Odd* weeks we meet at *11:30 UTC*
+- *Even* weeks we meet at *18:00 UTC*
 
 We use Jitsi voice/video, you can find a link to the meeting room [here](https://meet.greenhost.net/fdroid).
 
