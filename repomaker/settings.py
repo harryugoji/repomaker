@@ -25,7 +25,7 @@ TEST_DIR = os.path.join(tempfile.gettempdir(), 'test_dir')
 # Where user data such as repositories will be stored
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 
-SINGLE_USER_MODE = False
+SINGLE_USER_MODE = True
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/dev/howto/deployment/checklist/
