@@ -12,8 +12,6 @@ The F-Droid community welcomes your contribution. Without the community, there'l
     - [Contact us](#contact-us)
     - [Weekly office hours](#weekly-office-hours)
 
-- [FAQS](#faqs)
-
 ## Guide 
 
 ### Contribution checklist
