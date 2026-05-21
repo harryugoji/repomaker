@@ -11,7 +11,8 @@ There are several different ways to install Repomaker.
 Repomaker is available as Flatpak and
 [distributed on Flathub](https://flathub.org/apps/details/org.fdroid.Repomaker).
 Once you got [Flatpak installed on your system](https://flatpak.org/setup/),
-either go to your system's app store or execute the following commands (without `sudo`!):
+either go to your system's app store or execute the following commands
+(without `sudo`!):
 
 ```console
 $ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
@@ -38,7 +39,7 @@ methods, you can install it with _pip_ from PyPi.
 ### Requirements
 
 Please make sure you have the following requirements installed
-before proceeding with the installation. 
+before proceeding with the installation.
 
 
 #### Install
@@ -61,7 +62,7 @@ On Debian, you can simply run this:
 
 On Debian, you can simply run this:
 
-```
+```bash
 sudo apt install fdroidserver libmagic1 rsync git \
     python3-pyqt5.qtwebengine python3-pyqt5.qtwebkit
 ```
