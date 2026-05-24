@@ -1,5 +1,7 @@
 -r requirements.txt
 pywebview[qt5] < 3
 PyQt5
-PyQt5.QtWebEngineWidgets
+PyQt5-Qt5
+PyQt5_sip
 PyQtWebEngine
+PyQtWebEngine-Qt5
