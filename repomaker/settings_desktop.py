@@ -1,6 +1,5 @@
 import os
 from importlib.metadata import PackageNotFoundError, version
-from importlib.resources import files
 
 try:
     current_version = version("repomaker")
