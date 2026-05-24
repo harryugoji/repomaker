@@ -4,7 +4,8 @@ import os
 import subprocess
 import sys
 
-from setuptools import setup, find_packages, Command
+from setuptools import Command, find_packages, setup
+
 from repomaker import VERSION
 
 
@@ -20,8 +21,8 @@ class RepomakerStaticCheckCommand(Command):
         """Abstract method that is required to be overwritten"""
 
     def run(self):
-        if not os.path.isdir('repomaker-static'):
-            print('ERROR: repomaker-static is missing, run ./pre-release.sh')
+        if not os.path.isdir("repomaker-static"):
+            print("ERROR: repomaker-static is missing, run ./pre-release.sh")
             sys.exit(1)
 
 
@@ -38,71 +39,79 @@ class VersionCheckCommand(Command):
 
     def run(self):
         version = self.distribution.get_version()
-        version_git = subprocess.check_output(['git', 'describe', '--tags', '--always']).rstrip().decode('utf-8')
+        version_git = (
+            subprocess.check_output(["git", "describe", "--tags", "--always"])
+            .rstrip()
+            .decode("utf-8")
+        )
         if version != version_git:
-            print('ERROR: Release version mismatch! setup.py (%s) does not match git (%s)'
-                  % (version, version_git))
+            print(
+                "ERROR: Release version mismatch! setup.py (%s) does not match git (%s)"
+                % (version, version_git)
+            )
             sys.exit(1)
-        print('Upload using: twine upload --sign dist/repomaker-%s.tar.gz' % version)
+        print("Upload using: twine upload --sign dist/repomaker-%s.tar.gz" % version)
 
 
-DATA_PREFIX = os.path.join('share', 'repomaker')
+DATA_PREFIX = os.path.join("share", "repomaker")
 
 packages = find_packages()
 print("Packages: %s" % str(packages))
 
-with open(os.path.join(os.path.abspath(os.path.dirname(__file__)), 'README.md')) as f:
+with open(os.path.join(os.path.abspath(os.path.dirname(__file__)), "README.md")) as f:
     long_description = f.read()
 
 setup(
-    name='repomaker',
+    name="repomaker",
     version=VERSION,
-    packages=packages + ['repomaker-static'],
-    description='Create F-Droid repositories with ease',
+    packages=packages + ["repomaker-static"],
+    description="Create F-Droid repositories with ease",
     long_description=long_description,
-    long_description_content_type='text/markdown',
-    license='AGPL-3.0',
-    url='https://f-droid.org/repomaker/',
-    python_requires='>=3',
+    long_description_content_type="text/markdown",
+    license="AGPL-3.0",
+    url="https://f-droid.org/repomaker/",
+    python_requires=">=3",
     cmdclass={
-        'repomaker_static_check': RepomakerStaticCheckCommand,
-        'version_check': VersionCheckCommand,
+        "repomaker_static_check": RepomakerStaticCheckCommand,
+        "version_check": VersionCheckCommand,
     },
     setup_requires=[
-        'babel',
+        "babel",
     ],
     # List run-time dependencies here.  These will be installed by pip when
     # your project is installed. For an analysis of "install_requires" vs pip's
     # requirements files see:
     # https://packaging.python.org/en/latest/requirements.html
     install_requires=[
-        'django==4.2.16',
-        'django-allauth',
-        'django-tinymce >=2.6.0, <3',
-        'django-js-reverse>=0.9.0',
-        'django-compressor',
-        'django-modeltranslation <0.17',
-        'django-sass-processor',
-        'django-background-tasks >=1.1.13, <1.2',
-        'bleach >=2.1.4, <5.0',
-        'html5lib >= 1.1, <1.2',
-        'python-magic',
-        'qrcode',
-        'cryptography>=1.4.0',
-        'fdroidserver==2.3.2',
+        "django==4.2.16",
+        "django-allauth",
+        "django-tinymce >=2.6.0, <3",
+        "django-js-reverse>=0.9.0",
+        "django-compressor",
+        "django-modeltranslation <0.17",
+        "django-sass-processor",
+        "django-background-tasks >=1.1.13, <1.2",
+        "bleach >=2.1.4, <5.0",
+        "html5lib >= 1.1, <1.2",
+        "python-magic",
+        "qrcode",
+        "cryptography>=1.4.0",
+        "fdroidserver==2.3.2",
     ],
     # List additional groups of dependencies here (e.g. development dependencies).
     # You can install these using the following syntax, for example:
     # $ pip install -e .[dev,test]
     extras_require={
-        'gui': [
-            'PyQt5==5.10.0',
-            'pywebview[qt5] <3',
+        "gui": [
+            "PyQt5",
+            "pywebview[qt5] <3",
+            "PyQt5.QtWebEngineWidgets",
+            "PyQtWebEngine",
         ],
-        'test': [
-            'pycodestyle',
-            'coverage',
-            'pylint-django',
+        "test": [
+            "pycodestyle",
+            "coverage",
+            "pylint-django",
         ],
     },
     include_package_data=True,
@@ -111,12 +120,12 @@ setup(
     # "scripts" keyword. Entry points provide cross-platform support and allow
     # pip to create the appropriate form of executable for the target platform.
     entry_points={
-        'console_scripts': [
-            'repomaker-server = repomaker:runserver',
-            'repomaker-tasks = repomaker:process_tasks',
+        "console_scripts": [
+            "repomaker-server = repomaker:runserver",
+            "repomaker-tasks = repomaker:process_tasks",
         ],
-        'gui_scripts': [
-            'repomaker = repomaker.gui:main',
+        "gui_scripts": [
+            "repomaker = repomaker.gui:main",
         ],
     },
 )
