@@ -1,77 +1,77 @@
 from django.conf import settings
-from django.urls import include, re_path
+from django.conf.urls.static import static
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path, re_path
 from django.views.i18n import JavaScriptCatalog
 from django_js_reverse.views import urls_js
 
-from repomaker.models.storage import S3Storage, SshStorage, GitStorage
 from repomaker.models.backblaze import B2Storage
 from repomaker.models.filebase import FilebaseStorage
 from repomaker.models.rclonesupportedstorage import RcloneStorage
+from repomaker.models.storage import GitStorage, S3Storage, SshStorage
 from repomaker.views import media_serve
-from repomaker.views.apk import ApkUploadView, ApkPointerDeleteView
+from repomaker.views.apk import ApkPointerDeleteView, ApkUploadView
 from repomaker.views.app import (
-    AppDetailView,
     AppDeleteView,
+    AppDetailView,
     AppEditView,
-    AppTranslationCreateView,
     AppFeatureGraphicDeleteView,
-)
-from repomaker.views.gitstorage import (
-    GitStorageCreate,
-    GitStorageUpdate,
-    GitStorageDetail,
-    GitStorageDelete,
-)
-from repomaker.views.remoterepository import (
-    RemoteRepositoryCreateView,
-    AppRemoteAddView,
-    RemoteAppImportView,
-    RemoteAppImportViewScreenshots,
-)
-from repomaker.views.repository import (
-    RepositoryCreateView,
-    RepositoryView,
-    RepositoryUpdateView,
-    RepositoryDeleteView,
-    RepositoryListView,
-)
-from repomaker.views.s3storage import (
-    S3StorageCreate,
-    S3StorageDetail,
-    S3StorageUpdate,
-    S3StorageDelete,
+    AppTranslationCreateView,
 )
 from repomaker.views.b2storage import (
     B2StorageCreate,
+    B2StorageDelete,
     B2StorageDetail,
     B2StorageUpdate,
-    B2StorageDelete,
 )
 from repomaker.views.filebasestorage import (
     FilebaseStorageCreate,
+    FilebaseStorageDelete,
     FilebaseStorageDetail,
     FilebaseStorageUpdate,
-    FilebaseStorageDelete,
+)
+from repomaker.views.gitstorage import (
+    GitStorageCreate,
+    GitStorageDelete,
+    GitStorageDetail,
+    GitStorageUpdate,
 )
 from repomaker.views.rclonesupportedstorage import (
     RcloneStorageCreate,
+    RcloneStorageDelete,
     RcloneStorageDetail,
     RcloneStorageUpdate,
-    RcloneStorageDelete,
+)
+from repomaker.views.remoterepository import (
+    AppRemoteAddView,
+    RemoteAppImportView,
+    RemoteAppImportViewScreenshots,
+    RemoteRepositoryCreateView,
+)
+from repomaker.views.repository import (
+    RepositoryCreateView,
+    RepositoryDeleteView,
+    RepositoryListView,
+    RepositoryUpdateView,
+    RepositoryView,
+)
+from repomaker.views.s3storage import (
+    S3StorageCreate,
+    S3StorageDelete,
+    S3StorageDetail,
+    S3StorageUpdate,
 )
 from repomaker.views.screenshot import ScreenshotDeleteView
 from repomaker.views.sendrepolinktoappiverse import appiverseio_submit
 from repomaker.views.sshstorage import (
     SshStorageCreate,
-    SshStorageUpdate,
-    SshStorageDetail,
     SshStorageDelete,
+    SshStorageDetail,
+    SshStorageUpdate,
 )
 from repomaker.views.storage import StorageAddView
-from . import views
 
+from . import views
 
 urlpatterns = [
     re_path(r"^admin/", admin.site.urls),
@@ -338,3 +338,22 @@ if not settings.SINGLE_USER_MODE:
     urlpatterns += [
         re_path(r"^accounts/", include("allauth.urls")),
     ]
+
+if settings.DEBUG:
+    import debug_toolbar
+
+    urlpatterns += [
+        re_path("__debug__/", include(debug_toolbar.urls)),
+    ]
+
+
+if not settings.DEBUG:
+    import debug_toolbar
+
+    urlpatterns += [
+        re_path("__debug__/", include(debug_toolbar.urls)),
+    ]
+
+
+if settings.DEBUG:
+    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

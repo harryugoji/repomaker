@@ -12,6 +12,10 @@ python3 manage.py compilemessages
 # update npm packages
 npm install
 
+# precompile all occurrences of your SASS/SCSS files for the whole project
+# check https://github.com/jrief/django-sass-processor
+python3 manage.py compilescss
+
 # dialog-polyfill remove unused files
 rm -rf ${NODE}/dialog-polyfill/!(dialog-polyfill.*)
 
