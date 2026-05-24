@@ -8,3 +8,4 @@ cssselect
 django-background-tasks
 django-tinymce
 django-js-reverse
+django-debug-toolbar
