@@ -5,23 +5,23 @@ from django.core.checks import Error, register
 from fdroidserver import common
 from fdroidserver.exception import FDroidException
 
-VERSION = '1.0.0b3'
+VERSION = "1.0.0b3"
 
 # The name of the default user. Please DO NOT CHANGE
-DEFAULT_USER_NAME = 'user'
+DEFAULT_USER_NAME = "user"
 
 
 def runserver():
-    execute([sys.argv[0], 'migrate'])  # TODO move into package hook?
-    if len(sys.argv) <= 1 or sys.argv[1] != 'runserver':
-        sys.argv = sys.argv[:1] + ['runserver'] + sys.argv[1:]
-    sys.argv.append('--noreload')
+    execute([sys.argv[0], "migrate"])  # TODO move into package hook?
+    if len(sys.argv) <= 1 or sys.argv[1] != "runserver":
+        sys.argv = sys.argv[:1] + ["runserver"] + sys.argv[1:]
+    sys.argv.append("--noreload")
     execute(sys.argv)
 
 
 def process_tasks():
-    if len(sys.argv) <= 1 or sys.argv[1] != 'process_tasks':
-        sys.argv = sys.argv[:1] + ['process_tasks'] + sys.argv[1:]
+    if len(sys.argv) <= 1 or sys.argv[1] != "process_tasks":
+        sys.argv = sys.argv[:1] + ["process_tasks"] + sys.argv[1:]
     execute(sys.argv)
 
 
@@ -45,10 +45,11 @@ def execute(params):
 
     # create DATA_DIR if it doesn't exist
     from django.conf import settings
+
     if not os.path.isdir(settings.DATA_DIR):
         os.makedirs(settings.DATA_DIR)
 
-    if len(sys.argv) > 1 and sys.argv[1] == 'process_tasks':
+    if len(sys.argv) > 1 and sys.argv[1] == "process_tasks":
         non_atomic_background_tasks()
 
     # execute pending command
@@ -57,9 +58,12 @@ def execute(params):
 
 def non_atomic_background_tasks():
     from django import setup
+
     setup()
     import background_task.tasks
+
     from repomaker.tasks import DesktopRunner
+
     background_task.tasks.tasks._runner = DesktopRunner()  # pylint: disable=protected-access
 
 
@@ -69,39 +73,48 @@ def requirements_check(app_configs, **kwargs):  # pylint: disable=unused-argumen
     config = {}
     common.fill_config_defaults(config)
     common.config = config
-    if 'keytool' not in config:
+    if "keytool" not in config:
         errors.append(
             Error(
-                'Could not find `keytool` program.',
-                hint='This program usually comes with Java. Try to install JRE. '
-                     'On Debian-based system you can try to run '
-                     '`apt install default-jre-headless`.',
+                "Could not find `keytool` program.",
+                hint="This program usually comes with Java. Try to install JRE. "
+                "On Debian-based system you can try to run "
+                "`apt install default-jre-headless`.",
             )
         )
-    if 'jarsigner' not in config and not common.set_command_in_config('apksigner'):
+    if "jarsigner" not in config and not common.set_command_in_config("apksigner"):
         errors.append(
             Error(
-                'Could not find `jarsigner` or `apksigner`. At least one of them is required.',
-                hint='Please install the missing tool. On Debian-based systems you can try to run '
-                     '`apt install apksigner`.',
+                "Could not find `jarsigner` or `apksigner`. At least one of them is required.",
+                hint="Please install the missing tool. On Debian-based systems you can try to run "
+                "`apt install apksigner`.",
             )
         )
     # rsync
-    if common.find_command('rsync') is None:
+    if common.find_command("rsync") is None:
         errors.append(
             Error(
-                'Could not find `rsync` program.',
-                hint='Please install it before continuing. On Debian-based systems you can run '
-                     '`apt install rsync`.',
+                "Could not find `rsync` program.",
+                hint="Please install it before continuing. On Debian-based systems you can run "
+                "`apt install rsync`.",
             )
         )
     # git
-    if common.find_command('git') is None:
+    if common.find_command("git") is None:
         errors.append(
             Error(
-                'Could not find `git` program.',
-                hint='Please install it before continuing. On Debian-based systems you can run '
-                     '`apt install git`.',
+                "Could not find `git` program.",
+                hint="Please install it before continuing. On Debian-based systems you can run "
+                "`apt install git`.",
+            )
+        )
+    # rclone
+    if common.find_command("rclone") is None:
+        errors.append(
+            Error(
+                "Could not find `rclone` program.",
+                hint="Please install it before continuing. On Debian-based systems you can run "
+                "`apt install rclone`.",
             )
         )
     return errors
