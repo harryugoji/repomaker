@@ -94,7 +94,6 @@ INSTALLED_APPS = [
     "django.contrib.humanize",
     "django.contrib.sites",
     "allauth.account",
-    "allauth.socialaccount",
     "debug_toolbar",
 ]
 
@@ -105,6 +104,7 @@ if not SINGLE_USER_MODE:
     # http://django-allauth.readthedocs.io/en/latest/installation.html
     INSTALLED_APPS += [
         "allauth",
+        "allauth.account",
         "allauth.socialaccount",
         # 'allauth.socialaccount.providers.amazon',
         # 'allauth.socialaccount.providers.baidu',
