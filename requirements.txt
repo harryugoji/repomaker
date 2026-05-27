@@ -16,4 +16,3 @@ html5lib >= 1.1, <1.2
 libsass
 python-magic
 qrcode
-django-debug-toolbar
