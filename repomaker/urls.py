@@ -338,22 +338,3 @@ if not settings.SINGLE_USER_MODE:
     urlpatterns += [
         re_path(r"^accounts/", include("allauth.urls")),
     ]
-
-if settings.DEBUG:
-    import debug_toolbar
-
-    urlpatterns += [
-        re_path("__debug__/", include(debug_toolbar.urls)),
-    ]
-
-
-if not settings.DEBUG:
-    import debug_toolbar
-
-    urlpatterns += [
-        re_path("__debug__/", include(debug_toolbar.urls)),
-    ]
-
-
-if settings.DEBUG:
-    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
