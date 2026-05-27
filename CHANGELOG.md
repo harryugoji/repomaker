@@ -7,7 +7,7 @@ in the project's official repository.
 The Git tags can be verified with
 [the information from F-Droid's documentation](https://f-droid.org/docs/Release_Channels_and_Signing_Keys/).
 
-### 1.0.0b9 (2026-04-24)
+### 1.0.0b9 (2026-05-28)
 
 * Port  _django-background-tasks_ v1.2.8
 * Proper packaging of PyPi version
