@@ -4,7 +4,7 @@ androguard
 bleach>=2.1.4, <5.0
 cryptography>=1.4.0
 coverage==7.6.9
-django==4.2.16
+django==4.2
 django-background-tasks==1.2.8
 django-allauth==0.50.0
 django-compressor==4.6
