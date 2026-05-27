@@ -61,11 +61,12 @@ On Debian, you can simply run this:
 * `libmagic` for mime-type detection
 * `rsync` to publish repositories
 * `git` to publish repositories to git mirrors
+* `rclone` to publish repositories
 
 On Debian, you can simply run this:
 
 ```bash
-sudo apt install fdroidserver libmagic1 rsync git \
+sudo apt install fdroidserver libmagic1 rsync rclone git \
     python3-pyqt5.qtwebengine python3-pyqt5.qtwebkit
 ```
 
