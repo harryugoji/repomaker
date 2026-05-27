@@ -26,40 +26,40 @@ variables:
   apt-get dist-upgrade
 
 .setup-template: &setup-template
-- *apt-template
-- apt-get install
-      apksigner
-      build-essential
-      curl
-      git
-      libmagic1
-      python3-babel
-      python3-bleach
-      python3-cryptography
-      python3-dev
-      python3-django-allauth
-      python3-django-compressor
-      python3-django-modeltranslation
-      python3-django-sass-processor
-      python3-dockerpycreds
-      python3-libcloud
-      python3-libsass
-      python3-magic
-      python3-pip
-      python3-psycopg2
-      python3-qrcode
-      python3-rcssmin
-      python3-rjsmin
-      python3-venv
-      python3-setuptools
-      python3-websocket
-      python3-webview
-      python3-wheel
-      rsync
-      rclone
-      default-jre-headless
-      default-jdk
-      s3cmd
+  - *apt-template
+  - apt-get install
+    apksigner
+    build-essential
+    curl
+    git
+    libmagic1
+    python3-babel
+    python3-bleach
+    python3-cryptography
+    python3-dev
+    python3-django-allauth
+    python3-django-compressor
+    python3-django-modeltranslation
+    python3-django-sass-processor
+    python3-dockerpycreds
+    python3-libcloud
+    python3-libsass
+    python3-magic
+    python3-pip
+    python3-psycopg2
+    python3-qrcode
+    python3-rcssmin
+    python3-rjsmin
+    python3-venv
+    python3-setuptools
+    python3-websocket
+    python3-webview
+    python3-wheel
+    rsync
+    rclone
+    default-jre-headless
+    default-jdk
+    s3cmd
 
 pycodestyle:
   stage: test
@@ -83,6 +83,7 @@ pylint:
 
 units:
   stage: test
+  coverage: '/TOTAL.*? ([0-9]{1,3}(?:\.[0-9]+)?)%/'
   cache:
     paths:
       - /usr/local/lib/python*/dist-packages
@@ -114,7 +115,7 @@ docker:
   only:
     - master
   environment:
-      name: docker
+    name: docker
 
 deploy:
   stage: deploy
@@ -127,12 +128,12 @@ deploy:
     - echo "$SSH_PRIVATE_KEY" | base64 -d > ~/.ssh/id_rsa
     - ssh-keyscan -H $SSH_HOST > ~/.ssh/known_hosts
   script:
-    - ssh $SSH_USER@$SSH_HOST "cd $WORK_DIR &&  
-      docker compose down --remove-orphans --volumes &&  
-      docker image prune -af && 
-      docker system prune -af --volumes && 
-      sudo rm -rvf /var/lib/repomaker/ && 
-      docker compose up -d && 
+    - ssh $SSH_USER@$SSH_HOST "cd $WORK_DIR &&
+      docker compose down --remove-orphans --volumes &&
+      docker image prune -af &&
+      docker system prune -af --volumes &&
+      sudo rm -rvf /var/lib/repomaker/ &&
+      docker compose up -d &&
       exit"
   after_script:
     - rm -rf ~/.ssh

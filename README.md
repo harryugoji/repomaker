@@ -1,12 +1,14 @@
-[![build status](https://gitlab.com/fdroid/repomaker/badges/master/build.svg)](https://gitlab.com/fdroid/repomaker/commits/master)
+# Repomaker
+
+[![pipeline status](https://gitlab.com/fdroid/repomaker/badges/master/pipeline.svg)](https://gitlab.com/fdroid/repomaker/-/commits/master)
 [![coverage report](https://gitlab.com/fdroid/repomaker/badges/master/coverage.svg)](https://gitlab.com/fdroid/repomaker/-/jobs)
 [![translation status](https://hosted.weblate.org/widgets/f-droid/-/repomaker/svg-badge.svg)](https://hosted.weblate.org/projects/f-droid/repomaker/)
 
-# Installation
+## Installation
 
 There are several different ways to install Repomaker.
 
-## Flatpak
+### Flatpak
 
 Repomaker is available as Flatpak and
 [distributed on Flathub](https://flathub.org/apps/details/org.fdroid.Repomaker).
@@ -20,7 +22,7 @@ $ flatpak install flathub org.fdroid.Repomaker
 $ flatpak run --runtime=org.gnome.Sdk org.fdroid.Repomaker
 ```
 
-## On a server / Docker
+### On a server / Docker
 
 There is a test image available in Docker for quickly trying out
 Repomaker.  Note that you can run Repomaker on a server and make use
@@ -30,7 +32,7 @@ docs](https://gitlab.com/fdroid/repomaker/tree/master/docker) and the
 for more information on that topic.
 
 
-## PyPi
+### PyPi
 
 If you don't want or can't install Repomaker with one of the mentioned
 methods, you can install it with _pip_ from PyPi.

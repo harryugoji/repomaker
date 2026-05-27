@@ -62,7 +62,7 @@ with open(os.path.join(os.path.abspath(os.path.dirname(__file__)), "README.md"))
     long_description = f.read()
 
 setup(
-    name="repomaker-testpypi",
+    name="repomaker",
     version=VERSION,
     packages=packages + ["repomaker-static"],
     description="Create F-Droid repositories with ease",
@@ -97,18 +97,14 @@ setup(
         "qrcode",
         "cryptography>=1.4.0",
         "fdroidserver==2.3.2",
-        "pywebview==2.4",
-        "PyQt5",
-        "PyQtWebEngine",
     ],
     # List additional groups of dependencies here (e.g. development dependencies).
     # You can install these using the following syntax, for example:
     # $ pip install -e .[dev,test]
     extras_require={
         "gui": [
+            "pywebview==2.4",
             "PyQt5",
-            "pywebview[qt5] <3",
-            "PyQt5.QtWebEngineWidgets",
             "PyQtWebEngine",
         ],
         "test": [
