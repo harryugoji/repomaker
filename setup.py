@@ -62,7 +62,7 @@ with open(os.path.join(os.path.abspath(os.path.dirname(__file__)), "README.md"))
     long_description = f.read()
 
 setup(
-    name="repomaker",
+    name="repomaker-testpypi",
     version=VERSION,
     packages=packages + ["repomaker-static"],
     description="Create F-Droid repositories with ease",
@@ -83,20 +83,21 @@ setup(
     # requirements files see:
     # https://packaging.python.org/en/latest/requirements.html
     install_requires=[
-        "django==4.2.16",
-        "django-allauth",
-        "django-tinymce >=2.6.0, <3",
+        "django==4.2",
+        "django-allauth==0.50.0",
+        "django-tinymce==4.1.0",
         "django-js-reverse>=0.9.0",
         "django-compressor",
         "django-modeltranslation <0.17",
         "django-sass-processor",
-        "django-background-tasks >=1.1.13, <1.2",
+        "django-background-tasks==1.2.8",
         "bleach >=2.1.4, <5.0",
         "html5lib >= 1.1, <1.2",
         "python-magic",
         "qrcode",
         "cryptography>=1.4.0",
         "fdroidserver==2.3.2",
+        "pywebview",
     ],
     # List additional groups of dependencies here (e.g. development dependencies).
     # You can install these using the following syntax, for example:

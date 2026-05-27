@@ -5,7 +5,7 @@ from django.core.checks import Error, register
 from fdroidserver import common
 from fdroidserver.exception import FDroidException
 
-VERSION = "1.2.0b3"
+VERSION = "1.2.0b4"
 
 # The name of the default user. Please DO NOT CHANGE
 DEFAULT_USER_NAME = "user"
@@ -82,10 +82,18 @@ def requirements_check(app_configs, **kwargs):  # pylint: disable=unused-argumen
                 "`apt install default-jre-headless`.",
             )
         )
-    if "jarsigner" not in config and not common.set_command_in_config("apksigner"):
+    if "jarsigner" not in config:
         errors.append(
             Error(
-                "Could not find `jarsigner` or `apksigner`. At least one of them is required.",
+                "Could not find `jarsigner`.",
+                hint="Please install the missing tool. On Debian-based systems you can try to run "
+                "`apt install default-jdk`.",
+            )
+        )
+    if "apksigner" not in config:
+        errors.append(
+            Error(
+                "Could not find `apksigner`.",
                 hint="Please install the missing tool. On Debian-based systems you can try to run "
                 "`apt install apksigner`.",
             )
