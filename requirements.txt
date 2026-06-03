@@ -1,6 +1,6 @@
 -r debian/requirements.txt
 apache-libcloud>=2.0.0
-androguard
+androguard==4.1.3
 bleach>=2.1.4, <5.0
 cryptography>=1.4.0
 coverage==7.6.9
