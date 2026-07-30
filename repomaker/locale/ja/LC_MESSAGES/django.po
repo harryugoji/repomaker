@@ -17,700 +17,867 @@ msgstr ""
 
 #, python-format
 msgid "This file is not an update for %s"
-msgstr ""
+msgstr "このファイルは%sのアップデートではありません"
 
 msgid "This APK already exists in the current repo."
-msgstr ""
+msgstr "このAPKは現在のリポジトリに既に存在しています。"
 
 msgid "Invalid APK signature"
-msgstr ""
+msgstr "APKの署名が無効です"
 
 msgid "Invalid APK."
-msgstr ""
+msgstr "APKが無効です。"
 
 msgid "Unsupported File Type"
-msgstr ""
+msgstr "未サポートのファイル形式です"
 
 msgid "This file is of a different type than the other versions of this app."
-msgstr ""
+msgstr "このファイルは、このアプリの他のバージョンとは異なる種類のものです。"
 
 msgid "APK"
-msgstr ""
+msgstr "APK"
 
 msgid "Book"
-msgstr ""
+msgstr "本"
 
 msgid "Document"
-msgstr ""
+msgstr "ドキュメント"
 
 msgid "Image"
-msgstr ""
+msgstr "画像"
 
 msgid "Audio"
-msgstr ""
+msgstr "音声"
 
 msgid "Video"
-msgstr ""
+msgstr "動画"
 
 msgid "Other"
-msgstr ""
+msgstr "その他"
 
 msgid "This app does already exist in your repository."
-msgstr ""
+msgstr "このアプリは、あなたのレポジトリに既に存在します。"
 
 msgid "This app does not have any working versions available."
-msgstr ""
+msgstr "このアプリに機能するバージョンはありません。"
 
 msgid "Phone"
-msgstr ""
+msgstr "電話"
 
 msgid "7'' Tablet"
-msgstr ""
+msgstr "7インチタブレット"
 
 msgid "10'' Tablet"
-msgstr ""
+msgstr "10インチタブレット"
 
 msgid "TV"
-msgstr ""
+msgstr "テレビ"
 
 msgid "Wearable"
-msgstr ""
+msgstr "ウェアラブルデバイス"
 
 msgid "US Standard"
-msgstr ""
+msgstr "米国標準"
 
 msgid "Amazon S3 Storage"
-msgstr ""
+msgstr "Amazon S3 ストレージ"
 
-msgid "Enter a valid user name consisting of letters, numbers, underscores or hyphens."
+msgid ""
+"Enter a valid user name consisting of letters, numbers, underscores or "
+"hyphens."
 msgstr ""
+"文字、番号、半角アンダーバーと半角ハイフンからなる有効なユーザー名を入力して"
+"ください。"
 
 msgid "Enter a valid hostname."
-msgstr ""
+msgstr "正しいホスト名を入力してください。"
 
 msgid "Enter a valid path."
-msgstr ""
+msgstr "正しいパスを入力してください。"
 
 msgid "SSH Storage"
-msgstr ""
+msgstr "SSH ストレージ"
 
 msgid "Git Storage"
-msgstr ""
+msgstr "Git ストレージ"
 
 msgid "Default Storage"
-msgstr ""
+msgstr "既定のストレージ"
 
 msgid "American English"
-msgstr ""
+msgstr "米国英語"
 
 msgid "Change E-mail"
-msgstr ""
+msgstr "メールアドレスを変更"
 
 msgid "Sign Out"
-msgstr ""
+msgstr "サインアウト"
 
 msgid "Sign In"
-msgstr ""
+msgstr "サインイン"
 
 msgid "Sign Up"
-msgstr ""
+msgstr "登録"
 
 msgid "Distribute apps."
-msgstr ""
+msgstr "アプリを配布しましょう。"
 
 msgid "Spread the love."
-msgstr ""
+msgstr "愛を広げましょう。"
 
-msgid "Repomaker is a free web app built for creating collections of apps, music, books, videos and pictures to share with your peers. It uses F-Droid as the mobile distribution platform. Available on Android only."
+msgid ""
+"Repomaker is a free web app built for creating collections of apps, music, "
+"books, videos and pictures to share with your peers. It uses F-Droid as the "
+"mobile distribution platform. Available on Android only."
 msgstr ""
+"Repomakerは、アプリ、音楽、本、動画、写真のコレクションを作って友達や知人と共"
+"有するためのフリー・自由なウェブアプリです。このアプリはF-Droidを携帯端末用の"
+"配布プラットフォームとして使用しています。Androidのみで利用できます。"
 
 msgid "Login"
-msgstr ""
+msgstr "ログイン"
 
 msgid "Forgot Password"
-msgstr ""
+msgstr "パスワードを忘れた場合"
 
 msgid "Or login with"
-msgstr ""
+msgstr "または以下でログイン"
 
 msgid "Logout"
-msgstr ""
+msgstr "ログアウト"
 
 msgid "See you later"
-msgstr ""
+msgstr "また会いましょう"
 
-msgid "Your security is important to us. Please confirm that you want to logout."
+msgid ""
+"Your security is important to us. Please confirm that you want to logout."
 msgstr ""
+"あなたのセキュリティーは私たちにとって重要です。ログアウトしたい場合は承認し"
+"てください。"
 
 msgid "logout"
-msgstr ""
+msgstr "ログアウト"
 
 msgid "submit"
-msgstr ""
+msgstr "送信"
 
 msgid "We have sent you an email with a link to reset your password."
-msgstr ""
+msgstr "パスワードのリセット用のリンクを電子メールで送信しました。"
 
 msgid "Signup"
-msgstr ""
+msgstr "登録"
 
 msgid "Delete App Version"
-msgstr ""
+msgstr "アプリのバージョンを削除"
 
 #, python-format
-msgid "Are you sure you want to delete this version <strong>%(version)s</strong> (%(code)s) from your app <strong>%(app)s</strong>?"
+msgid ""
+"Are you sure you want to delete this version <strong>%(version)s</strong> "
+"(%(code)s) from your app <strong>%(app)s</strong>?"
 msgstr ""
+"アプリ <strong>%(app)s</strong> からこのバージョン <strong>%(version)s</"
+"strong>（%(code)s）を削除してよろしいですか？"
 
 msgid "Confirm"
-msgstr ""
+msgstr "承認"
 
 msgid "Delete App"
-msgstr ""
+msgstr "アプリを削除"
 
 #, python-format
 msgid "Are you sure you want to delete your app <strong>%(object)s</strong>?"
-msgstr ""
+msgstr "アプリ <strong>%(object)s</strong> を削除してよろしいですか？"
 
 #, python-format
 msgid "Edit %(app)s"
-msgstr ""
+msgstr "%(app)s を変更"
 
 msgid "Remove App"
-msgstr ""
+msgstr "アプリを削除"
 
 msgid "Done"
-msgstr ""
+msgstr "完了"
 
 msgid "By"
-msgstr ""
+msgstr "作者"
 
 msgid "Summary Override (40 characters)"
-msgstr ""
+msgstr "上書き用の要約文（40字）"
 
 msgid "Short Summary (40 characters)"
-msgstr ""
+msgstr "短い要約文（40字）"
 
 msgid "Category"
-msgstr ""
+msgstr "カテゴリー"
 
 msgid "Choose Category"
-msgstr ""
+msgstr "カテゴリーを選択"
 
 msgid "Description Override"
-msgstr ""
+msgstr "上書き用の説明文"
 
 msgid "Description"
-msgstr ""
+msgstr "説明"
 
 msgid "Screenshots"
-msgstr ""
+msgstr "スクリーンショット"
 
 msgid "Add files"
-msgstr ""
+msgstr "ファイルを追加"
 
 msgid "Drag and drop screenshots"
-msgstr ""
+msgstr "スクリーンショットをドラッグアンドドロップしてください"
 
 msgid "or"
-msgstr ""
+msgstr "または"
 
 msgid "browse to upload"
-msgstr ""
+msgstr "確認してアップロード"
 
 msgid "Feature Graphic"
-msgstr ""
+msgstr "機能グラフィック"
 
 msgid "Drag and drop a feature graphic"
-msgstr ""
+msgstr "機能グラフィックをドラッグアンドドロップ"
 
 msgid "Drag and drop .apk files"
-msgstr ""
+msgstr ".apk ファイルをドラッグアンドドロップ"
 
 msgid "Back"
-msgstr ""
+msgstr "戻る"
 
 msgid "Editing Disabled"
-msgstr ""
+msgstr "編集は無効になっています"
 
-msgid "This app gets updated automatically from the remote repo. If you want to edit it yourself, you need to disable automatic updates first. Please note that without automatic updates, you will need to add new versions manually."
+msgid ""
+"This app gets updated automatically from the remote repo. If you want to "
+"edit it yourself, you need to disable automatic updates first. Please note "
+"that without automatic updates, you will need to add new versions manually."
 msgstr ""
+"このアプリは自動的に遠隔のリポジトリからアップデートされます。もしご自身で変"
+"更したい場合は、まず自動アップデートを無効にする必要があります。なお、自動"
+"アップデートを無効にすると、新しいバージョンを手動で追加しなければならなくな"
+"ります。"
 
 msgid "Disable Automatic Updates"
-msgstr ""
+msgstr "自動アップデートを無効にする"
 
 msgid "Delete Feature Graphic"
-msgstr ""
+msgstr "機能グラフィックを削除"
 
 #, python-format
-msgid "Are you sure you want to delete the feature graphic from your app <strong>%(app)s</strong>?"
+msgid ""
+"Are you sure you want to delete the feature graphic from your app "
+"<strong>%(app)s</strong>?"
 msgstr ""
+"アプリ <strong>%(app)s</strong> から機能グラフィックを削除してよろしいです"
+"か？"
 
 #, python-format
 msgid "Languages (%(count)s)"
-msgstr ""
+msgstr "言語（%(count)s）"
 
 msgid "Edit"
-msgstr ""
+msgstr "編集"
 
 msgid "Add Translation"
-msgstr ""
+msgstr "翻訳を追加"
 
 #, python-format
 msgid "By %(author)s"
-msgstr ""
+msgstr "作者 %(author)s"
 
 #, python-format
 msgid "Updated %(time)s ago"
-msgstr ""
+msgstr "%(time)s前にアップデート"
 
 #, python-format
-msgid "This app gets automatically updated from the remote repo \"%(repo_name)s\"."
+msgid ""
+"This app gets automatically updated from the remote repo \"%(repo_name)s\"."
 msgstr ""
+"このアプリは遠隔のリポジトリ「%(repo_name)s」から自動的にアップデートされま"
+"す。"
 
 msgid "version history"
-msgstr ""
+msgstr "バージョンの履歴"
 
 #, python-format
 msgid "Version %(version)s (%(code)s)"
-msgstr ""
+msgstr "バージョン %(version)s（%(code)s）"
 
 #, python-format
 msgid "Released %(date)s"
-msgstr ""
+msgstr "リリース日 %(date)s"
 
 msgid "APK is still downloading..."
-msgstr ""
+msgstr "APKをダウンロードしています…"
 
 msgid "This app has no APK files."
-msgstr ""
+msgstr "このアプリにはAPKファイルがありません。"
 
-msgid "If you added this app from a remote repo, try deleting it and adding it again."
+msgid ""
+"If you added this app from a remote repo, try deleting it and adding it "
+"again."
 msgstr ""
+"このアプリを遠隔のリポジトリから追加した場合は、削除して改めて追加してみてく"
+"ださい。"
 
 msgid "Previous"
-msgstr ""
+msgstr "前へ"
 
 msgid "Next"
-msgstr ""
+msgstr "次へ"
 
 msgid "Add"
-msgstr ""
+msgstr "追加"
 
-msgid "There are currently no screenshots shown because this gives the repo owner the ability to track you."
+msgid ""
+"There are currently no screenshots shown because this gives the repo owner "
+"the ability to track you."
 msgstr ""
+"リポジトリの所有者があなたを追跡できるようになるため、現在スクリーンショット"
+"は表示されていません。"
 
 msgid "show screenshots"
-msgstr ""
+msgstr "スクリーンショットを表示"
 
 msgid "Delete Screenshot"
-msgstr ""
+msgstr "スクリーンショットを削除"
 
 #, python-format
-msgid "Are you sure you want to delete this screenshot from your app <strong>%(app)s</strong>?"
+msgid ""
+"Are you sure you want to delete this screenshot from your app "
+"<strong>%(app)s</strong>?"
 msgstr ""
+"アプリ <strong>%(app)s</strong> からこのスクリーンショットを削除してよろしい"
+"ですか？"
 
 msgid "Language Code"
-msgstr ""
+msgstr "言語コード"
 
 #, python-format
 msgid "Hello, %(user)s"
-msgstr ""
+msgstr "こんにちは、%(user)sさん"
 
 msgid "Please Wait!"
-msgstr ""
+msgstr "お待ちください！"
 
 msgid "Background Operation in Progress"
-msgstr ""
+msgstr "バックグラウンド作業が進行中です"
 
-msgid "Repomaker might be updating or publishing your repo. Or it might be updating a remote repo. Depending on the type and size of the background operation, this might take awhile."
+msgid ""
+"Repomaker might be updating or publishing your repo. Or it might be updating "
+"a remote repo. Depending on the type and size of the background operation, "
+"this might take awhile."
 msgstr ""
+"Repomakerはあなたのリポジトリをアップデートまたは公開している可能性、または、"
+"遠隔のリポジトリをアップデートしている可能性があります。バックグラウンド作業"
+"の種類とサイズに応じて、これにはしばらく時間がかかる可能性があります。"
 
 msgid "Try Again"
-msgstr ""
+msgstr "再度試す"
 
 msgid "The button won't work for you. Please press F5 to try again."
-msgstr ""
+msgstr "ボタンが機能しません。F5キーを押して再度試してください。"
 
 msgid "Error"
-msgstr ""
+msgstr "エラー"
 
 msgid "My Repos"
-msgstr ""
+msgstr "あなたのリポジトリ"
 
 #, python-format
 msgid "Published %(time_ago)s"
-msgstr ""
+msgstr "公開日時 %(time_ago)s"
 
 #, python-format
 msgid "Created %(time_ago)s"
-msgstr ""
+msgstr "作成日時 %(time_ago)s"
 
 msgid "Make a collection of apps to share"
-msgstr ""
+msgstr "共有するアプリのコレクションを作りましょう"
 
 msgid "Create Repo"
-msgstr ""
+msgstr "リポジトリを作成"
 
 msgid "New Repo"
-msgstr ""
+msgstr "新しいリポジトリ"
 
 msgid "Create"
-msgstr ""
+msgstr "作成"
 
 msgid "Delete Repo"
-msgstr ""
+msgstr "リポジトリを削除"
 
 #, python-format
 msgid "Are you sure you want to delete the repo <strong>%(repo)s</strong>?"
-msgstr ""
+msgstr "リポジトリ <strong>%(repo)s</strong> を削除してよろしいですか？"
 
-msgid "This will also delete all apps and other files from your repo. You will not be able to get them back, users of your repo will not be able to use it anymore and not receive updates for the apps they received from you. There is no way to recover this repo!"
+msgid ""
+"This will also delete all apps and other files from your repo. You will not "
+"be able to get them back, users of your repo will not be able to use it "
+"anymore and not receive updates for the apps they received from you. There "
+"is no way to recover this repo!"
 msgstr ""
+"これはあなたのリポジトリから全てのアプリとファイルを削除します。削除したアプ"
+"リとファイルを復元することはできません。あなたのリポジトリのユーザーは、リポ"
+"ジトリを使うことができなくなり、あなたから受け取ったアプリのアップデートを受"
+"け取ることができなくなります。このリポジトリを復旧するための方法はありませ"
+"ん！"
 
 msgid "Please only proceed if you know what you are doing!"
-msgstr ""
+msgstr "了解した場合にのみ続行してください！"
 
 msgid "Yes, I want to delete the repo"
-msgstr ""
+msgstr "はい、リポジトリを削除したいです"
 
 msgid "Edit Repo"
-msgstr ""
+msgstr "リポジトリを編集"
 
 msgid "Save Changes"
-msgstr ""
+msgstr "変更を保存"
 
 msgid "Content"
-msgstr ""
+msgstr "内容"
 
 msgid "Share"
-msgstr ""
+msgstr "共有"
 
 msgid "Info"
-msgstr ""
+msgstr "情報"
 
 msgid "Search for apps in your repository"
-msgstr ""
+msgstr "リポジトリのアプリを検索"
 
 msgid "add from gallery"
-msgstr ""
+msgstr "ギャラリーから追加"
 
 #, python-format
-msgid "Alternatively, drag and drop or %(label_start)schoose files%(label_end)s"
+msgid ""
+"Alternatively, drag and drop or %(label_start)schoose files%(label_end)s"
 msgstr ""
+"代わりにドラッグアンドドロップまたは%(label_start)sファイルを選"
+"択%(label_end)sしてください"
 
-msgid "Accepted files include Android apps, documents, eBooks, audio and video."
+msgid ""
+"Accepted files include Android apps, documents, eBooks, audio and video."
 msgstr ""
+"許可されているファイルには、Androidのアプリ、文書、電子書籍、音声、動画があり"
+"ます。"
 
 msgid "Your search did not return any results."
-msgstr ""
+msgstr "検索結果がありません。"
 
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 msgid "Storage"
-msgstr ""
+msgstr "ストレージ"
 
 msgid "Add Storage"
-msgstr ""
+msgstr "ストレージを追加"
 
 msgid "Fingerprint"
-msgstr ""
+msgstr "フィンガープリント"
 
 msgid "Remove Repo"
-msgstr ""
+msgstr "リポジトリを削除"
 
 msgid "Add storage to publish"
-msgstr ""
+msgstr "公開するストレージを追加"
 
-msgid "Your repo will be automatically published when you add storage. Repomaker does not publically promote your stuff. Only people who receive the direct link to your repo will be able to see it."
+msgid ""
+"Your repo will be automatically published when you add storage. Repomaker "
+"does not publically promote your stuff. Only people who receive the direct "
+"link to your repo will be able to see it."
 msgstr ""
+"あなたのリポジトリは、ストレージを追加すると自動的に公開されます。Repomakerは"
+"あなたのファイルなどを対外的に宣伝することはありません。あなたのリポジトリへ"
+"の直リンクを受け取った人だけが、リポジトリを見ることができます。"
 
 msgid "add storage"
-msgstr ""
+msgstr "ストレージを追加"
 
 #, python-format
 msgid "You have  <span>%(app_count)s app</span> in your repo. Share it!"
-msgid_plural "You have  <span>%(app_count)s apps</span> in your repo. Share it!"
+msgid_plural ""
+"You have  <span>%(app_count)s apps</span> in your repo. Share it!"
 msgstr[0] ""
+"<span>%(app_count)s個のアプリ</span>があなたのリポジトリにあります。共有しま"
+"しょう！"
 
 msgid "view repo"
-msgstr ""
+msgstr "リポジトリを閲覧"
 
 msgid "share public link"
-msgstr ""
+msgstr "公開リンクを共有"
 
 msgid "copy link"
-msgstr ""
+msgstr "リンクをコピー"
 
 msgid "add to an android phone"
-msgstr ""
+msgstr "Androidの電話に追加"
 
 msgid "To install these apps on your Android phone, add them to F-Droid."
 msgstr ""
+"これらのアプリをAndroidの電話にインストールするには、それらをF-Droidに追加し"
+"てください。"
 
 msgid "F-Droid ensures access to secure app updates."
-msgstr ""
+msgstr "F-Droidを使うと安全にアプリをアップデートできるようになります。"
 
 msgid "Scan QR"
-msgstr ""
+msgstr "QRコードをスキャン"
 
 #, python-format
 msgid "Check out this F-Droid repo: %(name)s"
-msgstr ""
+msgstr "このF-Droidのリポジトリをチェックしてください：%(name)s"
 
 msgid "Browse Gallery"
-msgstr ""
+msgstr "ギャラリーを表示"
 
 msgid "Search"
-msgstr ""
+msgstr "検索"
 
 #, python-format
 msgid "Category (%(count)s)"
-msgstr ""
+msgstr "カテゴリー（%(count)s）"
 
 msgid "All"
-msgstr ""
+msgstr "全て"
 
 #, python-format
 msgid "Source (%(count)s)"
-msgstr ""
+msgstr "ソース（%(count)s）"
 
 msgid "Add a repo"
-msgstr ""
+msgstr "リポジトリを追加"
 
 msgid "Clear filters"
-msgstr ""
+msgstr "フィルターをクリア"
 
 #, python-format
-msgid "No apps found that match '%(search_term)s'. Please try a different search or remove other filter criteria."
+msgid ""
+"No apps found that match '%(search_term)s'. Please try a different search or "
+"remove other filter criteria."
 msgstr ""
+"「%(search_term)s」に該当するアプリはありません。別のワードで検索するか、他の"
+"検索要件を外してください。"
 
 msgid "There are no apps in this repo."
-msgstr ""
+msgstr "このリポジトリにアプリはありません。"
 
 msgid "There are no apps available in the repos."
-msgstr ""
+msgstr "これらのリポジトリに利用できるアプリはありません。"
 
-msgid "If you just added a repo, wait for the apps to download and try again later."
+msgid ""
+"If you just added a repo, wait for the apps to download and try again later."
 msgstr ""
+"リポジトリを追加したばかりの場合は、アプリのダウンロードを待機して、後で再度"
+"試してください。"
 
-msgid "This repo has no apps in the selected category. Try clearing it or select a different repo."
+msgid ""
+"This repo has no apps in the selected category. Try clearing it or select a "
+"different repo."
 msgstr ""
+"このリポジトリには選択したカテゴリーのアプリがありません。カテゴリーの選択を"
+"外すか、別のリポジトリを選択してください。"
 
 msgid "There are no apps available in the selected category. Try clearing it."
 msgstr ""
+"選択したカテゴリーには利用可能なアプリがありません。カテゴリーを外してみてく"
+"ださい。"
 
 msgid "Delete Storage"
-msgstr ""
+msgstr "ストレージを削除"
 
 #, python-format
-msgid "Are you sure you want to remove the storage at <strong>%(object)s</strong> from your repo?"
+msgid ""
+"Are you sure you want to remove the storage at <strong>%(object)s</strong> "
+"from your repo?"
 msgstr ""
+"<strong>%(object)s</strong>のストレージをリポジトリから削除してよろしいです"
+"か？"
 
-msgid "This will not remove the content from that storage but will stop to publish future versions of your repo to it."
+msgid ""
+"This will not remove the content from that storage but will stop to publish "
+"future versions of your repo to it."
 msgstr ""
+"これはストレージから内容を削除しませんが、あなたのリポジトリの今後のバージョ"
+"ンは公開されなくなります。"
 
 msgid "Enable Storage"
-msgstr ""
+msgstr "ストレージを有効にする"
 
 msgid "Disable Storage"
-msgstr ""
+msgstr "ストレージを無効にする"
 
 msgid "Repo Address"
-msgstr ""
+msgstr "リポジトリのアドレス"
 
 msgid "Edit Storage"
-msgstr ""
+msgstr "ストレージを編集"
 
-msgid "Please make sure to add this public SSH key to your Git account for the upload to work. There are instructions for <a href=\"https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-keys.html#how-to-create-your-ssh-keys\">Gitlab</a> and <a href=\"https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys\">GitHub</a>."
+msgid ""
+"Please make sure to add this public SSH key to your Git account for the "
+"upload to work. There are instructions for <a href=\"https://docs.gitlab.com/"
+"ee/gitlab-basics/create-your-ssh-keys.html#how-to-create-your-ssh-"
+"keys\">Gitlab</a> and <a href=\"https://developer.github.com/v3/guides/"
+"managing-deploy-keys/#deploy-keys\">GitHub</a>."
 msgstr ""
+"アップロードを行うには、このSSHの公開鍵をあなたのGitアカウントに追加してくだ"
+"さい。<a href=\"https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-"
+"keys.html#how-to-create-your-ssh-keys\">GitLab</a>や<a href=\"https://"
+"developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys\">GitHub</a>"
+"に追加方法に関する説明があります。"
 
-msgid "Also, please make sure that the master branch of your repository is <b>not protected</b> from force pushing."
+msgid ""
+"Also, please make sure that the master branch of your repository is <b>not "
+"protected</b> from force pushing."
 msgstr ""
+"また、あなたのリポジトリのマスターブランチが強制プッシュから<b>保護されていな"
+"い</b>かどうかも確認してください。"
 
 msgid "Git Repository SSH Address"
-msgstr ""
+msgstr "GitリポジトリのSSHのアドレス"
 
 msgid "Region"
-msgstr ""
+msgstr "リージョン"
 
 msgid "Bucket"
-msgstr ""
+msgstr "バケット"
 
 msgid "Access Key ID"
-msgstr ""
+msgstr "アクセスキーのID"
 
-msgid "Please make sure to add this public SSH key to your SSH server's <tt> <a href=\"https://en.wikibooks.org/wiki/OpenSSH/Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/authorized_keys</a> </tt> file,\tif you have not done so already."
+msgid ""
+"Please make sure to add this public SSH key to your SSH server's <tt> <a "
+"href=\"https://en.wikibooks.org/wiki/OpenSSH/"
+"Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/"
+"authorized_keys</a> </tt> file,\tif you have not done so already."
 msgstr ""
+"既に行っていない場合は、SSHの公開鍵を、SSHサーバーの<tt> <a href=\"https://"
+"en.wikibooks.org/wiki/OpenSSH/"
+"Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/"
+"authorized_keys</a> </tt> ファイルに忘れず追加してください。"
 
-msgid "Security Warning: This gives repomaker write access to that storage. Please limit this user's access as much as possible."
+msgid ""
+"Security Warning: This gives repomaker write access to that storage. Please "
+"limit this user's access as much as possible."
 msgstr ""
+"セキュリティーに関する警告：これはRepomakerにストレージへの書き込みアクセスを"
+"許可します。このユーザーのアクセスはできる限り制限してください。"
 
 msgid "Username"
-msgstr ""
+msgstr "ユーザー名"
 
 msgid "Host"
-msgstr ""
+msgstr "ホスト"
 
 msgid "Path"
-msgstr ""
+msgstr "パス"
 
 msgid "Your local default SSH key will be used to connect to the storage."
-msgstr ""
+msgstr "あなたのローカルの既定のSSHの鍵がストレージへの接続に使用されます。"
 
-msgid "Please make sure to authorize this public SSH key for your remote storage, if you have not done so already."
+msgid ""
+"Please make sure to authorize this public SSH key for your remote storage, "
+"if you have not done so already."
 msgstr ""
+"まだ行っていない場合は、遠隔ストレージに使用するこのSSHの公開鍵を認証してくだ"
+"さい。"
 
 msgid "Activate this storage only once you have added the SSH key."
-msgstr ""
+msgstr "SSHの鍵を追加した後で、このストレージを有効にしてください。"
 
-msgid "If this storage is experiencing problems, please check that the SSH key works properly."
+msgid ""
+"If this storage is experiencing problems, please check that the SSH key "
+"works properly."
 msgstr ""
+"このストレージに問題が発生している場合は、SSHキーが適切に機能するかどうか確認"
+"してください。"
 
 #, python-format
 msgid "Update %(storage_name)s"
-msgstr ""
+msgstr "%(storage_name)sの更新"
 
 #, python-format
 msgid "Setup %(storage_name)s"
-msgstr ""
+msgstr "%(storage_name)sの設定"
 
 msgid "cancel"
-msgstr ""
+msgstr "キャンセル"
 
 msgid "save"
-msgstr ""
+msgstr "保存"
 
 msgid "Here's how to copy the SSH Address from GitLab:"
-msgstr ""
+msgstr "SSHのアドレスをGitLabからコピーする方法はこちらです。"
 
 msgid "Setup a place to store your repo"
-msgstr ""
+msgstr "リポジトリを保存する場所を設定"
 
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 msgid "Easy, free, requires an account"
-msgstr ""
+msgstr "簡単で無料。アカウントが必要です"
 
-msgid "Git is a popular tool to version control things. You can securely publish repos to GitLab, GitHub or any other Git service. Git services use SSH to securely copy files from your computer to remote computers."
+msgid ""
+"Git is a popular tool to version control things. You can securely publish "
+"repos to GitLab, GitHub or any other Git service. Git services use SSH to "
+"securely copy files from your computer to remote computers."
 msgstr ""
+"Gitは人気のあるバージョン管理ツールです。GitLab、GitHub、その他のGitサービス"
+"で安全にリポジトリを公開することができます。Gitのサービスは、あなたのコン"
+"ピューターから遠隔のコンピューターにファイルを安全にコピーするために、SSHを使"
+"用しています。"
 
 msgid "Setup"
-msgstr ""
+msgstr "設定"
 
 msgid "GitLab"
-msgstr ""
+msgstr "GitLab"
 
 msgid "GitHub"
-msgstr ""
+msgstr "GitHub"
 
 msgid "SSH"
-msgstr ""
+msgstr "SSH"
 
 msgid "Requires a personal web server or host that supports SSH"
-msgstr ""
+msgstr "SSHをサポートする個人用ウェブサーバーまたはホストが必要です"
 
-msgid "SSH is a technology that can be used to copy files securely to remote computers. When using Git as storage, the files will also be copied via SSH. But the pure SSH option directly copies the files without using any other technology."
+msgid ""
+"SSH is a technology that can be used to copy files securely to remote "
+"computers. When using Git as storage, the files will also be copied via SSH. "
+"But the pure SSH option directly copies the files without using any other "
+"technology."
 msgstr ""
+"SSHは遠隔のコンピューターに安全にファイルをコピーするために使用できる技術で"
+"す。Gitをストレージとして使用する場合は、ファイルはSSHを介してコピーされま"
+"す。ただし、純粋なSSHのオプションは、他の技術を使わずに直接ファイルをコピーし"
+"ます。"
 
 msgid "Amazon S3"
-msgstr ""
+msgstr "Amazon S3"
 
 msgid "Requires an Amazon account, Pricing varies"
-msgstr ""
+msgstr "Amazonのアカウントが必要です。料金は使用形態で変化します"
 
-msgid "Amazon S3 is a web service offered by Amazon Web Services. Amazon S3 provides storages through web service interfaces. Pricing varies. Visit the Amazon S3 website for details."
+msgid ""
+"Amazon S3 is a web service offered by Amazon Web Services. Amazon S3 "
+"provides storages through web service interfaces. Pricing varies. Visit the "
+"Amazon S3 website for details."
 msgstr ""
+"Amazon S3は、Amazon Web Servicesnにより提供されているウェブサービスです。"
+"Amazon S3は、ウェブサービスのインターフェースを経由してストレージを提供してい"
+"ます。価格は変動です。詳細についてはAmazon S3のウェブサイトをご覧ください。"
 
 #, python-format
 msgid "Version %(version)s (%(date)s)"
-msgstr ""
+msgstr "バージョン %(version)s（%(date)s）"
 
 msgid "Added"
-msgstr ""
+msgstr "追加しました"
 
 msgid "There was an error creating the repository. Please try again!"
-msgstr ""
+msgstr "リポジトリの作成時にエラーが発生しました。再度試してください！"
 
 msgid "Enter email"
-msgstr ""
+msgstr "電子メールアドレスを入力してください"
 
-msgid "Enter your email address and we'll send a link to reset it. If you did not sign up with an email, we cannot help you securely reset your password."
+msgid ""
+"Enter your email address and we'll send a link to reset it. If you did not "
+"sign up with an email, we cannot help you securely reset your password."
 msgstr ""
+"あなたの電子メールを入力したら、リセット用のリンクを送信します。電子メールで"
+"登録しなかった場合は、パスワードを安全にリセットすることはできません。"
 
 msgid "This is not a valid language code."
-msgstr ""
+msgstr "これは正しい言語コードではありません。"
 
 msgid "This language already exists. Please choose another one!"
-msgstr ""
+msgstr "この言語は既に存在しています。別の言語を選択してください！"
 
 msgid "Enter SSH URL"
-msgstr ""
+msgstr "SSHのURLを入力してください"
 
 msgid "Raw Git URL"
-msgstr ""
+msgstr "生の Git URL"
 
-msgid "This is the location where the uploaded files can be accessed from in raw form. Leave empty for GitHub or GitLab.com repositories."
+msgid ""
+"This is the location where the uploaded files can be accessed from in raw "
+"form. Leave empty for GitHub or GitLab.com repositories."
 msgstr ""
+"これは、アップロードされたファイルに raw の形式でアクセスできる場所です。"
+"GitHubまたはGitLab.comのリポジトリの場合は空欄のままにしてください。"
 
 msgid "This URL must start with 'git@'."
-msgstr ""
+msgstr "このURLは 'git@' から始まるものでなければなりません。"
 
 msgid "This URL must end with '.git'."
-msgstr ""
+msgstr "このURLは '.git' で終わるものでなければなりません。"
 
-msgid "This URL is invalid. Please copy the exact SSH URL of your git repository."
+msgid ""
+"This URL is invalid. Please copy the exact SSH URL of your git repository."
 msgstr ""
+"このURLは正しくありません。あなたのgitリポジトリの正確なSSHのURLをコピーして"
+"ください。"
 
 msgid "Please add a valid URLfor the raw content of this git repository."
-msgstr ""
+msgstr "この Git リポジトリの raw のコンテンツの正しいURLを追加してください。"
 
 msgid "Repository URL"
-msgstr ""
+msgstr "リポジトリのURL"
 
-msgid "Please use a URL with a fingerprint at the end, so we can validate the authenticity of the repository."
+msgid ""
+"Please use a URL with a fingerprint at the end, so we can validate the "
+"authenticity of the repository."
 msgstr ""
+"リポジトリの真正性を検証できるよう、最後にフィンガープリントが付いているURLを"
+"使用してください。"
 
 msgid "Please don't add one of your own repositories here."
-msgstr ""
+msgstr "ここにはあなたが所有するリポジトリを追加しないでください。"
 
 #, python-format
 msgid "Could not validate repository: %s"
-msgstr ""
+msgstr "リポジトリを検証できませんでした: %s"
 
 msgid "Describe the repo"
-msgstr ""
+msgstr "リポジトリの説明文を入力してください"
 
 msgid "Bucket Name"
-msgstr ""
+msgstr "バケット名"
 
 msgid "Secret Access Key"
-msgstr ""
+msgstr "秘密アクセスキー"
 
 msgid "Other regions are currently not supported."
-msgstr ""
+msgstr "他のリージョンは現在サポートしていません。"
 
 msgid "Language"
-msgstr ""
+msgstr "言語"
 
 msgid "Select Screenshot for upload"
-msgstr ""
+msgstr "アップロードするスクリーンショットを選択してください"
 
 msgid "Use local default SSH Key"
-msgstr ""
+msgstr "ローカルの既定のSSHキーを使用"
 
 msgid "User Name"
-msgstr ""
+msgstr "ユーザー名"
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "This is the location where the uploaded files can be accessed from."
 msgstr ""
+"これは、ここからアップロード済のファイルにアクセスすることができる場所です。"
 
 msgid "Primary Storage"
-msgstr ""
+msgstr "優先ストレージ"
 
 msgid "Make this storage the primary storage of the repository."
-msgstr ""
+msgstr "このストレージを、リポジトリの優先ストレージに設定。"

@@ -3,8 +3,9 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Adolfo Jayme Barrientos <fitojb@ubuntu.com>, 2020.
 # H <joaquinfc@protonmail.com>, 2020.
+# Xusi Fons <xusi@keemail.me>, 2025.
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:54+0000\nPO-Revision-Date: 2020-08-30 19:37+0000\nLast-Translator: H <joaquinfc@protonmail.com>\nLanguage-Team: Spanish <https://hosted.weblate.org/projects/f-droid/repomaker/es/>\nLanguage: es\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 4.2.1-dev\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2018-09-01 20:54+0000\nPO-Revision-Date: 2025-12-03 04:00+0000\nLast-Translator: Xusi Fons <xusi@keemail.me>\nLanguage-Team: Spanish <https://hosted.weblate.org/projects/f-droid/repomaker/es/>\nLanguage: es\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 5.15-dev\n"
 
 #, python-format
 msgid "This file is not an update for %s"
@@ -533,7 +534,7 @@ msgid "Access Key ID"
 msgstr "ID de la clave de acceso"
 
 msgid "Please make sure to add this public SSH key to your SSH server's <tt> <a href=\"https://en.wikibooks.org/wiki/OpenSSH/Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/authorized_keys</a> </tt> file,\tif you have not done so already."
-msgstr "Asegúrese de haber añadido su clave pública SSH  a fichero <tt> <a href=\"https://en.wikibooks.org/wiki/OpenSSH/Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/authorized_keys</a> </tt> de su servidor SSH si no lo ha hecho ya."
+msgstr "Asegúrese de haber añadido su clave pública SSH al fichero <tt> <a href=\"https://en.wikibooks.org/wiki/OpenSSH/Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/authorized_keys</a> </tt> de su servidor SSH si no lo ha hecho ya."
 
 msgid "Security Warning: This gives repomaker write access to that storage. Please limit this user's access as much as possible."
 msgstr "Advertencia de seguridad: Con esto Repomaker obtiene acceso de escritura a este almacenamiento. Por favor limite el acceso de este usuario tanto como sea posible."
@@ -693,7 +694,7 @@ msgid "Use local default SSH Key"
 msgstr "Use la clave SSH local predeterminada"
 
 msgid "User Name"
-msgstr "Nombre de usuario"
+msgstr "Nombre del usuario"
 
 msgid "URL"
 msgstr "URL"

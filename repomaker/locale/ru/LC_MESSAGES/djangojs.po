@@ -10,12 +10,15 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2020-04-09 03:09+0000\n"
 "Last-Translator: Golubev Alexander <fatzer2@gmail.com>\n"
-"Language-Team: Russian <https://hosted.weblate.org/projects/f-droid/repomaker-javascript/ru/>\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/f-droid/"
+"repomaker-javascript/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
 "X-Generator: Weblate 4.0-dev\n"
 
 #, javascript-format
@@ -23,8 +26,12 @@ msgid "Available %s"
 msgstr "Доступно: %s"
 
 #, javascript-format
-msgid "This is the list of available %s. You may choose some by selecting them in the box below and then clicking the \"Choose\" arrow between the two boxes."
-msgstr "Здесь перечислены доступные %s. Выбор осуществляется в рамке ниже, нажатием стрелки \"Выбрать\" посередине."
+msgid ""
+"This is the list of available %s. You may choose some by selecting them in "
+"the box below and then clicking the \"Choose\" arrow between the two boxes."
+msgstr ""
+"Здесь перечислены доступные %s. Выбор осуществляется в рамке ниже, нажатием "
+"стрелки \"Выбрать\" посередине."
 
 #, javascript-format
 msgid "Type into this box to filter down the list of available %s."
@@ -34,7 +41,7 @@ msgid "Filter"
 msgstr "Отсеять"
 
 msgid "Choose all"
-msgstr "Выбрать всё"
+msgstr "Выбрать все"
 
 #, javascript-format
 msgid "Click to choose all %s at once."
@@ -51,11 +58,15 @@ msgid "Chosen %s"
 msgstr "Выбрано %s"
 
 #, javascript-format
-msgid "This is the list of chosen %s. You may remove some by selecting them in the box below and then clicking the \"Remove\" arrow between the two boxes."
-msgstr "Это список выбранных %s. Убрать некоторые из них можно последовательным выделением в рамке ниже и нажатием стрелки \"Убрать\" посередине."
+msgid ""
+"This is the list of chosen %s. You may remove some by selecting them in the "
+"box below and then clicking the \"Remove\" arrow between the two boxes."
+msgstr ""
+"Это список выбранных %s. Убрать некоторые из них можно последовательным "
+"выделением в рамке ниже и нажатием стрелки \"Убрать\" посередине."
 
 msgid "Remove all"
-msgstr "Убрать всё"
+msgstr "Убрать все"
 
 #, javascript-format
 msgid "Click to remove all chosen %s at once."
@@ -68,14 +79,28 @@ msgstr[1] "Выбрано %(sel)s из %(cnt)s"
 msgstr[2] "Выбрано %(sel)s из %(cnt)s"
 msgstr[3] "Выбрано %(sel)s из %(cnt)s"
 
-msgid "You have unsaved changes on individual editable fields. If you run an action, your unsaved changes will be lost."
-msgstr "У Вас остались несохранённые изменения в некоторых полях. Если Вы продолжите действие, несохранённые изменения будут утеряны."
+msgid ""
+"You have unsaved changes on individual editable fields. If you run an "
+"action, your unsaved changes will be lost."
+msgstr ""
+"У Вас остались несохраненные изменения в некоторых полях. Если Вы продолжите "
+"действие, несохраненные изменения будут утеряны."
 
-msgid "You have selected an action, but you haven't saved your changes to individual fields yet. Please click OK to save. You'll need to re-run the action."
-msgstr "Вы выбрали действие, но ещё не сохранили свои изменения в отдельных полях. Нажмите \"Ок\", чтобы сохранить их. Действие придётся повторить."
+msgid ""
+"You have selected an action, but you haven't saved your changes to "
+"individual fields yet. Please click OK to save. You'll need to re-run the "
+"action."
+msgstr ""
+"Вы выбрали действие, но еще не сохранили свои изменения в отдельных полях. "
+"Нажмите \"Ок\", чтобы сохранить их. Действие придется повторить."
 
-msgid "You have selected an action, and you haven't made any changes on individual fields. You're probably looking for the Go button rather than the Save button."
-msgstr "Вы выбрали действие и не измененили ни одного поля. Скорее всего, Вам нужна кнопка Перехода, а не \"Сохранить\"."
+msgid ""
+"You have selected an action, and you haven't made any changes on individual "
+"fields. You're probably looking for the Go button rather than the Save "
+"button."
+msgstr ""
+"Вы выбрали действие и не измененили ни одного поля. Скорее всего, Вам нужна "
+"кнопка Перехода, а не \"Сохранить\"."
 
 #, javascript-format
 msgid "Note: You are %s hour ahead of server time."
@@ -239,7 +264,7 @@ msgid "Added"
 msgstr "Добавлено"
 
 msgid "You can only upload images here."
-msgstr "Здесь можно только добавлять  изображения."
+msgstr "Здесь можно только добавлять изображения."
 
 #, javascript-format
 msgid "Uploading %s file..."

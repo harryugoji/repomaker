@@ -9,7 +9,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "PO-Revision-Date: 2020-05-06 19:12+0000\n"
 "Last-Translator: signz signotorez <signotorez@gmail.com>\n"
-"Language-Team: Indonesian <https://hosted.weblate.org/projects/f-droid/repomaker/id/>\n"
+"Language-Team: Indonesian <https://hosted.weblate.org/projects/f-droid/"
+"repomaker/id/>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,19 +23,21 @@ msgid "This file is not an update for %s"
 msgstr "Berkas ini bukan pembaruan untuk %s"
 
 msgid "This APK already exists in the current repo."
-msgstr ""
+msgstr "APK ini sudah ada di repositori saat ini."
 
 msgid "Invalid APK signature"
-msgstr ""
+msgstr "Tanda tangan APK tidak valid"
 
 msgid "Invalid APK."
-msgstr ""
+msgstr "APK tidak valid."
 
 msgid "Unsupported File Type"
-msgstr ""
+msgstr "Jenis Berkas yang Tidak Didukung"
 
 msgid "This file is of a different type than the other versions of this app."
 msgstr ""
+"Berkas ini memiliki jenis yang berbeda dari versi-versi lain dari aplikasi "
+"ini."
 
 msgid "APK"
 msgstr "APK"
@@ -82,16 +85,20 @@ msgid "US Standard"
 msgstr "Standar AS"
 
 msgid "Amazon S3 Storage"
-msgstr ""
+msgstr "Penyimpanan Amazon S3"
 
-msgid "Enter a valid user name consisting of letters, numbers, underscores or hyphens."
-msgstr "Cantumkan nama pengguna yang benar terdiri dari huruf, angka, garis bawah atau tanda hubung."
+msgid ""
+"Enter a valid user name consisting of letters, numbers, underscores or "
+"hyphens."
+msgstr ""
+"Cantumkan nama pengguna yang benar terdiri dari huruf, angka, garis bawah "
+"atau tanda hubung."
 
 msgid "Enter a valid hostname."
-msgstr ""
+msgstr "Masukkan nama host yang valid."
 
 msgid "Enter a valid path."
-msgstr ""
+msgstr "Masukkan jalur yang valid."
 
 msgid "SSH Storage"
 msgstr "Penyimpanan SSH"
@@ -100,7 +107,7 @@ msgid "Git Storage"
 msgstr "Penyimpanan Git"
 
 msgid "Default Storage"
-msgstr ""
+msgstr "Penyimpanan Default"
 
 msgid "American English"
 msgstr "Inggris Amerika"
@@ -123,8 +130,15 @@ msgstr "Distribusikan aplikasi."
 msgid "Spread the love."
 msgstr "Sebarkan kasih sayang."
 
-msgid "Repomaker is a free web app built for creating collections of apps, music, books, videos and pictures to share with your peers. It uses F-Droid as the mobile distribution platform. Available on Android only."
-msgstr "Repomaker adalah aplikasi web gratis dibuat untuk menciptakan koleksi beberapa aplikasi, musik, buku, video dan gambar untuk disebarkan dengan sesama Anda. Ini digunakan F-Droid sebagai pelantar distribusi perangkat bergerak. Tersedia pada Android saja."
+msgid ""
+"Repomaker is a free web app built for creating collections of apps, music, "
+"books, videos and pictures to share with your peers. It uses F-Droid as the "
+"mobile distribution platform. Available on Android only."
+msgstr ""
+"Repomaker adalah aplikasi web gratis dibuat untuk menciptakan koleksi "
+"beberapa aplikasi, musik, buku, video dan gambar untuk disebarkan dengan "
+"sesama Anda. Ini digunakan F-Droid sebagai pelantar distribusi perangkat "
+"bergerak. Tersedia pada Android saja."
 
 msgid "Login"
 msgstr "Masuk"
@@ -141,8 +155,11 @@ msgstr "Keluar"
 msgid "See you later"
 msgstr "Sampai jumpa kembali"
 
-msgid "Your security is important to us. Please confirm that you want to logout."
-msgstr "Keamanan Anda sangat penting bagi kami. Harap dipastikan bahwa Anda ingin keluar."
+msgid ""
+"Your security is important to us. Please confirm that you want to logout."
+msgstr ""
+"Keamanan Anda sangat penting bagi kami. Harap dipastikan bahwa Anda ingin "
+"keluar."
 
 msgid "logout"
 msgstr "keluar"
@@ -151,7 +168,9 @@ msgid "submit"
 msgstr "ajukan"
 
 msgid "We have sent you an email with a link to reset your password."
-msgstr "Kami mengirim email kepada anda dengan tautan untuk mengatur ulang kata sandi Anda."
+msgstr ""
+"Kami mengirim email kepada anda dengan tautan untuk mengatur ulang kata "
+"sandi Anda."
 
 msgid "Signup"
 msgstr "Daftar"
@@ -160,8 +179,12 @@ msgid "Delete App Version"
 msgstr "Hapus Versi Aplikasi"
 
 #, python-format
-msgid "Are you sure you want to delete this version <strong>%(version)s</strong> (%(code)s) from your app <strong>%(app)s</strong>?"
-msgstr "Apakah anda yakin untuk menghapus versi ini <strong>%(version)s</strong> (%(code)s) dari aplikasi Anda <strong>%(app)s</strong>?"
+msgid ""
+"Are you sure you want to delete this version <strong>%(version)s</strong> "
+"(%(code)s) from your app <strong>%(app)s</strong>?"
+msgstr ""
+"Apakah anda yakin untuk menghapus versi ini <strong>%(version)s</strong> "
+"(%(code)s) dari aplikasi Anda <strong>%(app)s</strong>?"
 
 msgid "Confirm"
 msgstr "Pastikan"
@@ -171,7 +194,8 @@ msgstr "Hapus Aplikasi"
 
 #, python-format
 msgid "Are you sure you want to delete your app <strong>%(object)s</strong>?"
-msgstr "Apakah Anda yakin ingin menghapus aplikasi Anda <strong>%(object)s</strong>?"
+msgstr ""
+"Apakah Anda yakin ingin menghapus aplikasi Anda <strong>%(object)s</strong>?"
 
 #, python-format
 msgid "Edit %(app)s"
@@ -199,7 +223,7 @@ msgid "Choose Category"
 msgstr "Pilih Kategori"
 
 msgid "Description Override"
-msgstr "Semua Deskripsi"
+msgstr "Deskripsi Penggantian"
 
 msgid "Description"
 msgstr "Deskripsi"
@@ -232,10 +256,17 @@ msgid "Back"
 msgstr "Kembali"
 
 msgid "Editing Disabled"
-msgstr ""
+msgstr "Pengeditan Dinonaktifkan"
 
-msgid "This app gets updated automatically from the remote repo. If you want to edit it yourself, you need to disable automatic updates first. Please note that without automatic updates, you will need to add new versions manually."
-msgstr "Aplikasi ini diperbarui secara otomatis dari repo jarak jauh. Apabila anda ingin mengubahnya sendiri, Anda harus menonaktifkan pembaruan otomatis terlebih dahulu. Harap diingat bahwa tanpa pembaruan otomatis, anda harus menambahkan versi baru sendiri."
+msgid ""
+"This app gets updated automatically from the remote repo. If you want to "
+"edit it yourself, you need to disable automatic updates first. Please note "
+"that without automatic updates, you will need to add new versions manually."
+msgstr ""
+"Aplikasi ini diperbarui secara otomatis dari repo jarak jauh. Apabila anda "
+"ingin mengubahnya sendiri, Anda harus menonaktifkan pembaruan otomatis "
+"terlebih dahulu. Harap diingat bahwa tanpa pembaruan otomatis, anda harus "
+"menambahkan versi baru sendiri."
 
 msgid "Disable Automatic Updates"
 msgstr "Nonaktifkan Pembaruan Otomatis"
@@ -244,8 +275,12 @@ msgid "Delete Feature Graphic"
 msgstr "Hapus Fitur Grafis"
 
 #, python-format
-msgid "Are you sure you want to delete the feature graphic from your app <strong>%(app)s</strong>?"
-msgstr "Apakah Anda yakin ingin menghapus fitur grafis dari aplikasi Anda <strong>%(app)s</strong>?"
+msgid ""
+"Are you sure you want to delete the feature graphic from your app "
+"<strong>%(app)s</strong>?"
+msgstr ""
+"Apakah Anda yakin ingin menghapus fitur grafis dari aplikasi Anda "
+"<strong>%(app)s</strong>?"
 
 #, python-format
 msgid "Languages (%(count)s)"
@@ -266,8 +301,11 @@ msgid "Updated %(time)s ago"
 msgstr "Diperbarui %(time)s yang lalu"
 
 #, python-format
-msgid "This app gets automatically updated from the remote repo \"%(repo_name)s\"."
-msgstr "Aplikasi ini diperbarui secara otomatis dari repo jarak jauh \"%(repo_name)s\"."
+msgid ""
+"This app gets automatically updated from the remote repo \"%(repo_name)s\"."
+msgstr ""
+"Aplikasi ini diperbarui secara otomatis dari repo jarak jauh "
+"\"%(repo_name)s\"."
 
 msgid "version history"
 msgstr "sejarah versi"
@@ -286,8 +324,12 @@ msgstr "Masih mengunduh APK…"
 msgid "This app has no APK files."
 msgstr "Aplikasi ini tidak memiliki berkas APK."
 
-msgid "If you added this app from a remote repo, try deleting it and adding it again."
-msgstr "Apabila Anda menambahkan aplikasi ini dari repo jarak jauh, coba untuk menghapusnya dan menambahkannya lagi."
+msgid ""
+"If you added this app from a remote repo, try deleting it and adding it "
+"again."
+msgstr ""
+"Apabila Anda menambahkan aplikasi ini dari repo jarak jauh, coba untuk "
+"menghapusnya dan menambahkannya lagi."
 
 msgid "Previous"
 msgstr "Sebelumnya"
@@ -298,8 +340,12 @@ msgstr "Selanjutnya"
 msgid "Add"
 msgstr "Tambah"
 
-msgid "There are currently no screenshots shown because this gives the repo owner the ability to track you."
-msgstr "Tidak terdapat tangkapan layar yang bisa ditampilkan dikarenakan hal ini dapat memberikan kemampuan pemilik repo untuk melacak Anda."
+msgid ""
+"There are currently no screenshots shown because this gives the repo owner "
+"the ability to track you."
+msgstr ""
+"Tidak terdapat tangkapan layar yang bisa ditampilkan dikarenakan hal ini "
+"dapat memberikan kemampuan pemilik repo untuk melacak Anda."
 
 msgid "show screenshots"
 msgstr "tampilkan tangkapan layar"
@@ -308,8 +354,12 @@ msgid "Delete Screenshot"
 msgstr "Hapus Tangkapan Layar"
 
 #, python-format
-msgid "Are you sure you want to delete this screenshot from your app <strong>%(app)s</strong>?"
-msgstr "Apakah Anda yakin ingin menghapus tangkapan layar ini dari aplikasi Anda <strong>%(app)s</strong>?"
+msgid ""
+"Are you sure you want to delete this screenshot from your app "
+"<strong>%(app)s</strong>?"
+msgstr ""
+"Apakah Anda yakin ingin menghapus tangkapan layar ini dari aplikasi Anda "
+"<strong>%(app)s</strong>?"
 
 msgid "Language Code"
 msgstr "Kode Bahasa"
@@ -324,20 +374,28 @@ msgstr "Harap Menunggu!"
 msgid "Background Operation in Progress"
 msgstr "Operasi Latar Belakang masih Berlangsung"
 
-msgid "Repomaker might be updating or publishing your repo. Or it might be updating a remote repo. Depending on the type and size of the background operation, this might take awhile."
-msgstr "Repomaker mungkin bisa memperbarui atau menerbitkan repo Anda. Atau bisa memperbarui repo jarak jauh. Bergantung pada tipe dan ukuran operasi latar belakang, ini mungkin membutuhkan waktu."
+msgid ""
+"Repomaker might be updating or publishing your repo. Or it might be updating "
+"a remote repo. Depending on the type and size of the background operation, "
+"this might take awhile."
+msgstr ""
+"Repomaker mungkin bisa memperbarui atau menerbitkan repo Anda. Atau bisa "
+"memperbarui repo jarak jauh. Bergantung pada tipe dan ukuran operasi latar "
+"belakang, ini mungkin membutuhkan waktu."
 
 msgid "Try Again"
 msgstr "Coba Lagi"
 
 msgid "The button won't work for you. Please press F5 to try again."
-msgstr "Tombol tidak dapat bekerja untuk Anda. Harap menekan F5 untuk mencoba kembali."
+msgstr ""
+"Tombol tidak dapat bekerja untuk Anda. Harap menekan F5 untuk mencoba "
+"kembali."
 
 msgid "Error"
-msgstr ""
+msgstr "Kesalahan"
 
 msgid "My Repos"
-msgstr ""
+msgstr "Repo saya"
 
 #, python-format
 msgid "Published %(time_ago)s"
@@ -366,353 +424,473 @@ msgstr "Hapus Repo"
 msgid "Are you sure you want to delete the repo <strong>%(repo)s</strong>?"
 msgstr "Apakah Anda yakin ingin menghapus repo <strong>%(repo)s</strong>?"
 
-msgid "This will also delete all apps and other files from your repo. You will not be able to get them back, users of your repo will not be able to use it anymore and not receive updates for the apps they received from you. There is no way to recover this repo!"
+msgid ""
+"This will also delete all apps and other files from your repo. You will not "
+"be able to get them back, users of your repo will not be able to use it "
+"anymore and not receive updates for the apps they received from you. There "
+"is no way to recover this repo!"
 msgstr ""
+"Ini juga akan menghapus semua aplikasi dan berkas lain dari repositori Anda. "
+"Anda tidak akan dapat mengembalikannya, pengguna repositori Anda tidak akan "
+"dapat menggunakannya lagi, dan tidak akan menerima pembaruan untuk aplikasi "
+"yang mereka terima dari Anda. Tidak ada cara untuk memulihkan repositori ini!"
 
 msgid "Please only proceed if you know what you are doing!"
-msgstr ""
+msgstr "Silakan lanjutkan hanya jika Anda tahu apa yang Anda lakukan!"
 
 msgid "Yes, I want to delete the repo"
-msgstr ""
+msgstr "Ya, saya ingin menghapus repositori"
 
 msgid "Edit Repo"
-msgstr ""
+msgstr "Edit Repositori"
 
 msgid "Save Changes"
-msgstr ""
+msgstr "Simpan Perubahan"
 
 msgid "Content"
-msgstr ""
+msgstr "Konten"
 
 msgid "Share"
-msgstr ""
+msgstr "Bagikan"
 
 msgid "Info"
-msgstr ""
+msgstr "Informasi"
 
 msgid "Search for apps in your repository"
-msgstr ""
+msgstr "Cari aplikasi di repositori Anda"
 
 msgid "add from gallery"
-msgstr ""
+msgstr "tambahkan dari galeri"
 
 #, python-format
-msgid "Alternatively, drag and drop or %(label_start)schoose files%(label_end)s"
-msgstr ""
+msgid ""
+"Alternatively, drag and drop or %(label_start)schoose files%(label_end)s"
+msgstr "Atau, seret dan lepas atau %(label_start)spilih berkas%(label_end)s"
 
-msgid "Accepted files include Android apps, documents, eBooks, audio and video."
+msgid ""
+"Accepted files include Android apps, documents, eBooks, audio and video."
 msgstr ""
+"Berkas yang diterima meliputi aplikasi Android, dokumen, e-book, audio, dan "
+"video."
 
 msgid "Your search did not return any results."
-msgstr ""
+msgstr "Pencarian Anda tidak menemukan hasil apa pun."
 
 msgid "Name"
 msgstr "Nama"
 
 msgid "Storage"
-msgstr ""
+msgstr "Penyimpanan"
 
 msgid "Add Storage"
-msgstr ""
+msgstr "Tambahkan Penyimpanan"
 
 msgid "Fingerprint"
-msgstr ""
+msgstr "Sidik jari"
 
 msgid "Remove Repo"
-msgstr ""
+msgstr "Hapus Repo"
 
 msgid "Add storage to publish"
-msgstr ""
+msgstr "Tambahkan penyimpanan untuk mempublikasikan"
 
-msgid "Your repo will be automatically published when you add storage. Repomaker does not publically promote your stuff. Only people who receive the direct link to your repo will be able to see it."
+msgid ""
+"Your repo will be automatically published when you add storage. Repomaker "
+"does not publically promote your stuff. Only people who receive the direct "
+"link to your repo will be able to see it."
 msgstr ""
+"Repo Anda akan secara otomatis dipublikasikan saat Anda menambahkan "
+"penyimpanan. Repomaker tidak mempromosikan konten Anda secara publik. Hanya "
+"orang-orang yang menerima tautan langsung ke repo Anda yang dapat melihatnya."
 
 msgid "add storage"
-msgstr ""
+msgstr "tambahkan penyimpanan"
 
 #, python-format
 msgid "You have  <span>%(app_count)s app</span> in your repo. Share it!"
-msgid_plural "You have  <span>%(app_count)s apps</span> in your repo. Share it!"
+msgid_plural ""
+"You have  <span>%(app_count)s apps</span> in your repo. Share it!"
 msgstr[0] ""
+"Anda memiliki <span>%(app_count)s aplikasi</span> di repositori Anda. "
+"Bagikan!"
 
 msgid "view repo"
-msgstr ""
+msgstr "lihat repo"
 
 msgid "share public link"
-msgstr ""
+msgstr "bagikan tautan publik"
 
 msgid "copy link"
-msgstr ""
+msgstr "salin tautan"
 
 msgid "add to an android phone"
-msgstr ""
+msgstr "tambahkan ke ponsel Android"
 
 msgid "To install these apps on your Android phone, add them to F-Droid."
 msgstr ""
+"Untuk menginstal aplikasi-aplikasi ini di ponsel Android Anda, tambahkan ke "
+"F-Droid."
 
 msgid "F-Droid ensures access to secure app updates."
-msgstr ""
+msgstr "F-Droid memastikan akses ke pembaruan aplikasi yang aman."
 
 msgid "Scan QR"
-msgstr ""
+msgstr "Pindai QR"
 
 #, python-format
 msgid "Check out this F-Droid repo: %(name)s"
-msgstr ""
+msgstr "Lihat repositori F-Droid ini: %(name)s"
 
 msgid "Browse Gallery"
-msgstr ""
+msgstr "Lihat Galeri"
 
 msgid "Search"
-msgstr ""
+msgstr "Cari"
 
 #, python-format
 msgid "Category (%(count)s)"
-msgstr ""
+msgstr "Kategori (%(count)s)"
 
 msgid "All"
-msgstr ""
+msgstr "Semua"
 
 #, python-format
 msgid "Source (%(count)s)"
-msgstr ""
+msgstr "Sumber (%(count)s)"
 
 msgid "Add a repo"
-msgstr ""
+msgstr "Tambahkan repositori"
 
 msgid "Clear filters"
-msgstr ""
+msgstr "Bersihkan filter"
 
 #, python-format
-msgid "No apps found that match '%(search_term)s'. Please try a different search or remove other filter criteria."
+msgid ""
+"No apps found that match '%(search_term)s'. Please try a different search or "
+"remove other filter criteria."
 msgstr ""
+"Tidak ditemukan aplikasi yang sesuai dengan ‘%(search_term)s’. Silakan coba "
+"pencarian lain atau hapus kriteria filter lainnya."
 
 msgid "There are no apps in this repo."
-msgstr ""
+msgstr "Tidak ada aplikasi di repositori ini."
 
 msgid "There are no apps available in the repos."
-msgstr ""
+msgstr "Tidak ada aplikasi yang tersedia di repositori."
 
-msgid "If you just added a repo, wait for the apps to download and try again later."
+msgid ""
+"If you just added a repo, wait for the apps to download and try again later."
 msgstr ""
+"Jika Anda baru saja menambahkan repositori, tunggu hingga aplikasi selesai "
+"diunduh dan coba lagi nanti."
 
-msgid "This repo has no apps in the selected category. Try clearing it or select a different repo."
+msgid ""
+"This repo has no apps in the selected category. Try clearing it or select a "
+"different repo."
 msgstr ""
+"Repositori ini tidak memiliki aplikasi dalam kategori yang dipilih. Coba "
+"bersihkan repositori ini atau pilih repositori yang berbeda."
 
 msgid "There are no apps available in the selected category. Try clearing it."
 msgstr ""
+"Tidak ada aplikasi yang tersedia di kategori yang dipilih. Coba hapus "
+"kategorinya."
 
 msgid "Delete Storage"
-msgstr ""
+msgstr "Hapus Penyimpanan"
 
 #, python-format
-msgid "Are you sure you want to remove the storage at <strong>%(object)s</strong> from your repo?"
+msgid ""
+"Are you sure you want to remove the storage at <strong>%(object)s</strong> "
+"from your repo?"
 msgstr ""
+"Apakah Anda yakin ingin menghapus penyimpanan di <strong>%(object)s</strong> "
+"dari repositori Anda?"
 
-msgid "This will not remove the content from that storage but will stop to publish future versions of your repo to it."
+msgid ""
+"This will not remove the content from that storage but will stop to publish "
+"future versions of your repo to it."
 msgstr ""
+"Ini tidak akan menghapus konten dari penyimpanan tersebut, tetapi akan "
+"menghentikan publikasi versi-versi mendatang dari repositori Anda ke sana."
 
 msgid "Enable Storage"
-msgstr ""
+msgstr "Aktifkan Penyimpanan"
 
 msgid "Disable Storage"
-msgstr ""
+msgstr "Nonaktifkan Penyimpanan"
 
 msgid "Repo Address"
-msgstr ""
+msgstr "Alamat Repo"
 
 msgid "Edit Storage"
-msgstr ""
+msgstr "Edit Penyimpanan"
 
-msgid "Please make sure to add this public SSH key to your Git account for the upload to work. There are instructions for <a href=\"https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-keys.html#how-to-create-your-ssh-keys\">Gitlab</a> and <a href=\"https://developer.github.com/v3/guides/managing-deploy-keys/#deploy-keys\">GitHub</a>."
+msgid ""
+"Please make sure to add this public SSH key to your Git account for the "
+"upload to work. There are instructions for <a href=\"https://docs.gitlab.com/"
+"ee/gitlab-basics/create-your-ssh-keys.html#how-to-create-your-ssh-"
+"keys\">Gitlab</a> and <a href=\"https://developer.github.com/v3/guides/"
+"managing-deploy-keys/#deploy-keys\">GitHub</a>."
 msgstr ""
+"Pastikan Anda menambahkan kunci SSH publik ini ke akun Git Anda agar proses "
+"unggahan dapat berjalan dengan lancar. Tersedia petunjuk untuk <a "
+"href=\"https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-"
+"keys.html#how-to-create-your-ssh-keys\">GitLab</a> dan <a href=\"https://"
+"developer.github.com/v3/guides/managing-deploy-keys/# deploy-keys\">GitHub</"
+"a>."
 
-msgid "Also, please make sure that the master branch of your repository is <b>not protected</b> from force pushing."
+msgid ""
+"Also, please make sure that the master branch of your repository is <b>not "
+"protected</b> from force pushing."
 msgstr ""
+"Selain itu, pastikan bahwa cabang utama (master branch) repositori Anda "
+"<b>tidak dilindungi</b> dari force push."
 
 msgid "Git Repository SSH Address"
-msgstr ""
+msgstr "Alamat SSH Repositori Git"
 
 msgid "Region"
-msgstr ""
+msgstr "Wilayah"
 
 msgid "Bucket"
-msgstr ""
+msgstr "Bucket"
 
 msgid "Access Key ID"
-msgstr ""
+msgstr "ID Kunci Akses"
 
-msgid "Please make sure to add this public SSH key to your SSH server's <tt> <a href=\"https://en.wikibooks.org/wiki/OpenSSH/Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/authorized_keys</a> </tt> file,\tif you have not done so already."
+msgid ""
+"Please make sure to add this public SSH key to your SSH server's <tt> <a "
+"href=\"https://en.wikibooks.org/wiki/OpenSSH/"
+"Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/"
+"authorized_keys</a> </tt> file,\tif you have not done so already."
 msgstr ""
+"Silakan pastikan untuk menambahkan kunci SSH publik ini ke berkas <tt> <a "
+"href=\"https://en.wikibooks.org/wiki/OpenSSH/"
+"Client_Configuration_Files#.7E.2F.ssh.2Fauthorized_keys\">~/.ssh/"
+"authorized_keys</a> </tt> pada server SSH Anda,    jika Anda belum "
+"melakukannya."
 
-msgid "Security Warning: This gives repomaker write access to that storage. Please limit this user's access as much as possible."
+msgid ""
+"Security Warning: This gives repomaker write access to that storage. Please "
+"limit this user's access as much as possible."
 msgstr ""
+"Peringatan Keamanan: Ini memberikan akses tulis kepada repomaker ke "
+"penyimpanan tersebut. Mohon batasi akses pengguna ini sebanyak mungkin."
 
 msgid "Username"
-msgstr ""
+msgstr "Nama Pengguna"
 
 msgid "Host"
-msgstr ""
+msgstr "Tuan rumah"
 
 msgid "Path"
-msgstr ""
+msgstr "Jalur"
 
 msgid "Your local default SSH key will be used to connect to the storage."
 msgstr ""
+"Kunci SSH default lokal Anda akan digunakan untuk terhubung ke penyimpanan."
 
-msgid "Please make sure to authorize this public SSH key for your remote storage, if you have not done so already."
+msgid ""
+"Please make sure to authorize this public SSH key for your remote storage, "
+"if you have not done so already."
 msgstr ""
+"Silakan pastikan untuk mengotorisasi kunci SSH publik ini untuk penyimpanan "
+"jarak jauh Anda, jika Anda belum melakukannya."
 
 msgid "Activate this storage only once you have added the SSH key."
-msgstr ""
+msgstr "Aktifkan penyimpanan ini hanya setelah Anda menambahkan kunci SSH."
 
-msgid "If this storage is experiencing problems, please check that the SSH key works properly."
+msgid ""
+"If this storage is experiencing problems, please check that the SSH key "
+"works properly."
 msgstr ""
+"Jika penyimpanan ini mengalami masalah, silakan periksa apakah kunci SSH "
+"berfungsi dengan baik."
 
 #, python-format
 msgid "Update %(storage_name)s"
-msgstr ""
+msgstr "Perbarui %(storage_name)s"
 
 #, python-format
 msgid "Setup %(storage_name)s"
-msgstr ""
+msgstr "Konfigurasi %(storage_name)s"
 
 msgid "cancel"
-msgstr ""
+msgstr "batalkan"
 
 msgid "save"
-msgstr ""
+msgstr "simpan"
 
 msgid "Here's how to copy the SSH Address from GitLab:"
-msgstr ""
+msgstr "Berikut cara menyalin Alamat SSH dari GitLab:"
 
 msgid "Setup a place to store your repo"
-msgstr ""
+msgstr "Siapkan tempat untuk menyimpan repo Anda"
 
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 msgid "Easy, free, requires an account"
-msgstr ""
+msgstr "Mudah, gratis, memerlukan akun"
 
-msgid "Git is a popular tool to version control things. You can securely publish repos to GitLab, GitHub or any other Git service. Git services use SSH to securely copy files from your computer to remote computers."
+msgid ""
+"Git is a popular tool to version control things. You can securely publish "
+"repos to GitLab, GitHub or any other Git service. Git services use SSH to "
+"securely copy files from your computer to remote computers."
 msgstr ""
+"Git adalah alat populer untuk mengelola versi. Anda dapat mempublikasikan "
+"repositori secara aman ke GitLab, GitHub, atau layanan Git lainnya. Layanan "
+"Git menggunakan SSH untuk mentransfer berkas secara aman dari komputer Anda "
+"ke komputer jarak jauh."
 
 msgid "Setup"
-msgstr ""
+msgstr "Pengaturan"
 
 msgid "GitLab"
-msgstr ""
+msgstr "GitLab"
 
 msgid "GitHub"
-msgstr ""
+msgstr "GitHub"
 
 msgid "SSH"
-msgstr ""
+msgstr "SSH"
 
 msgid "Requires a personal web server or host that supports SSH"
 msgstr ""
+"Membutuhkan server web pribadi atau penyedia hosting yang mendukung SSH"
 
-msgid "SSH is a technology that can be used to copy files securely to remote computers. When using Git as storage, the files will also be copied via SSH. But the pure SSH option directly copies the files without using any other technology."
+msgid ""
+"SSH is a technology that can be used to copy files securely to remote "
+"computers. When using Git as storage, the files will also be copied via SSH. "
+"But the pure SSH option directly copies the files without using any other "
+"technology."
 msgstr ""
+"SSH adalah teknologi yang dapat digunakan untuk mentransfer berkas secara "
+"aman ke komputer jarak jauh. Saat menggunakan Git sebagai penyimpanan, "
+"berkas-berkas tersebut juga akan ditransfer melalui SSH. Namun, opsi SSH "
+"murni secara langsung mentransfer berkas tanpa menggunakan teknologi lain."
 
 msgid "Amazon S3"
-msgstr ""
+msgstr "Amazon S3"
 
 msgid "Requires an Amazon account, Pricing varies"
-msgstr ""
+msgstr "Membutuhkan akun Amazon, Harga bervariasi"
 
-msgid "Amazon S3 is a web service offered by Amazon Web Services. Amazon S3 provides storages through web service interfaces. Pricing varies. Visit the Amazon S3 website for details."
+msgid ""
+"Amazon S3 is a web service offered by Amazon Web Services. Amazon S3 "
+"provides storages through web service interfaces. Pricing varies. Visit the "
+"Amazon S3 website for details."
 msgstr ""
+"Amazon S3 adalah layanan web yang ditawarkan oleh Amazon Web Services. "
+"Amazon S3 menyediakan penyimpanan melalui antarmuka layanan web. Harga "
+"bervariasi. Kunjungi situs web Amazon S3 untuk detailnya."
 
 #, python-format
 msgid "Version %(version)s (%(date)s)"
-msgstr ""
+msgstr "Versi %(version)s (%(date)s)"
 
 msgid "Added"
-msgstr ""
+msgstr "Ditambahkan"
 
 msgid "There was an error creating the repository. Please try again!"
-msgstr ""
+msgstr "Terjadi kesalahan saat membuat repositori. Silakan coba lagi!"
 
 msgid "Enter email"
-msgstr ""
+msgstr "Masukkan alamat email"
 
-msgid "Enter your email address and we'll send a link to reset it. If you did not sign up with an email, we cannot help you securely reset your password."
+msgid ""
+"Enter your email address and we'll send a link to reset it. If you did not "
+"sign up with an email, we cannot help you securely reset your password."
 msgstr ""
+"Masukkan alamat email Anda dan kami akan mengirimkan tautan untuk "
+"meresetnya. Jika Anda tidak mendaftar dengan alamat email, kami tidak dapat "
+"membantu Anda mereset kata sandi Anda dengan aman."
 
 msgid "This is not a valid language code."
-msgstr ""
+msgstr "Ini bukan kode bahasa yang valid."
 
 msgid "This language already exists. Please choose another one!"
-msgstr ""
+msgstr "Bahasa ini sudah ada. Silakan pilih bahasa lain!"
 
 msgid "Enter SSH URL"
-msgstr ""
+msgstr "Masukkan URL SSH"
 
 msgid "Raw Git URL"
-msgstr ""
+msgstr "URL Git mentah"
 
-msgid "This is the location where the uploaded files can be accessed from in raw form. Leave empty for GitHub or GitLab.com repositories."
+msgid ""
+"This is the location where the uploaded files can be accessed from in raw "
+"form. Leave empty for GitHub or GitLab.com repositories."
 msgstr ""
+"Ini adalah lokasi di mana berkas yang diunggah dapat diakses dalam bentuk "
+"mentah. Biarkan kosong untuk repositori GitHub atau GitLab.com."
 
 msgid "This URL must start with 'git@'."
-msgstr ""
+msgstr "URL ini harus dimulai dengan ‘git@’."
 
 msgid "This URL must end with '.git'."
-msgstr ""
+msgstr "URL ini harus diakhiri dengan ‘.git’."
 
-msgid "This URL is invalid. Please copy the exact SSH URL of your git repository."
+msgid ""
+"This URL is invalid. Please copy the exact SSH URL of your git repository."
 msgstr ""
+"URL ini tidak valid. Silakan salin URL SSH yang tepat dari repositori Git "
+"Anda."
 
 msgid "Please add a valid URLfor the raw content of this git repository."
 msgstr ""
+"Silakan tambahkan URL yang valid untuk konten mentah repositori Git ini."
 
 msgid "Repository URL"
-msgstr ""
+msgstr "URL Repositori"
 
-msgid "Please use a URL with a fingerprint at the end, so we can validate the authenticity of the repository."
+msgid ""
+"Please use a URL with a fingerprint at the end, so we can validate the "
+"authenticity of the repository."
 msgstr ""
+"Silakan gunakan URL yang dilengkapi dengan fingerprint di bagian akhir, "
+"sehingga kami dapat memverifikasi keaslian repositori."
 
 msgid "Please don't add one of your own repositories here."
-msgstr ""
+msgstr "Jangan tambahkan salah satu repositori Anda sendiri di sini."
 
 #, python-format
 msgid "Could not validate repository: %s"
-msgstr ""
+msgstr "Tidak dapat memvalidasi repositori: %s"
 
 msgid "Describe the repo"
-msgstr ""
+msgstr "Jelaskan repo"
 
 msgid "Bucket Name"
-msgstr ""
+msgstr "Nama Bucket"
 
 msgid "Secret Access Key"
-msgstr ""
+msgstr "Kunci Akses Rahasia"
 
 msgid "Other regions are currently not supported."
-msgstr ""
+msgstr "Wilayah lain saat ini belum didukung."
 
 msgid "Language"
-msgstr ""
+msgstr "Bahasa"
 
 msgid "Select Screenshot for upload"
-msgstr ""
+msgstr "Pilih tangkapan layar untuk diunggah"
 
 msgid "Use local default SSH Key"
-msgstr ""
+msgstr "Gunakan kunci SSH default lokal"
 
 msgid "User Name"
-msgstr ""
+msgstr "Nama Pengguna"
 
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 msgid "This is the location where the uploaded files can be accessed from."
-msgstr ""
+msgstr "Ini adalah lokasi di mana berkas yang diunggah dapat diakses."
 
 msgid "Primary Storage"
-msgstr ""
+msgstr "Penyimpanan Utama"
 
 msgid "Make this storage the primary storage of the repository."
 msgstr "Jadikan penyimpanan ini sebagai penyimpanan repositori utama."
